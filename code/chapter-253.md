@@ -1,0 +1,21 @@
+## Chapter 253
+
+### GRADE CROSSINGS
+
+## SEPARATE GRADES FOR RAILROADS AND HIGHWAYS
+
+### Act 92 of 1893
+
+253.1-253.33 Repealed. 1993, Act 354, Imd. Eff. Jan. 14, 1994.
+
+## SEPARATE GRADES FOR RAILROADS AND HIGHWAYS
+
+### Act 114 of 1925
+
+253.51-253.74 Repealed. 1993, Act 354, Imd. Eff. Jan. 14, 1994.
+
+## GRADE SEPARATION BONDS
+
+### Act 235 of 1931
+
+253.91 Repealed. 2002, Act 333, Imd. Eff. May 23, 2002.
