@@ -1,0 +1,3 @@
+# Sec. 31-4-5. Unauthorized ascending, scaling, climbing on, rappelling down, or descending of building or structure without written authorization.
+
+It shall be unlawful for any person to willfully ascend, scale, climb on, rappel down, or descend any private, or public, building or structure without the written authorization of the property owner, lessee, agent or trustee thereof, or for any person ascending, scaling, climbing on, rappelling down, or descending any private, or public, building or structure, upon being notified to discontinue such activity by the owner, lessee, agent or trustee thereof, to neglect or refuse to do so. (Code 1984, § 38-4-1; Ord. No. 573-H, § 1(39-1-98), eff. 1-8-1984)
