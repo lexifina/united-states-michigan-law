@@ -1,0 +1,5 @@
+# Sec. 8-15-312. Protection of basements and cellars.
+
+Every multiple dwelling having 20 or more sleeping rooms or sleeping accommodations for 40 or more persons and exceeding two stories in height and having a basement or cellar, the floor above which is not of fireproof construction, shall have its basement or cellar ceiling protected with metal lath and three-quarters of an inch of Portland cement or gypsum plaster, or fire-rated material of equal rating, or the basement or cellar shall be protected with an approved automatic, sprinkler system or an approved self-supervised and property maintained automatic sprinkler system or an approved self-supervised and property maintained automatic fire-alarm system. The floor of the cellar or lowest floor in every dwelling shall be free from dampness and, when determined to be necessary by an authorized local official, shall be concreted with not less than three inches of concrete of good quality and with a finished surface.
+
+(Code 1984, § 9-1-312; Ord. No. 18-03, § 1(9-1-312), eff. 7-18-2003; Ord. No. 36-04, § 1(9-1-312), eff. 12-1-2004)
