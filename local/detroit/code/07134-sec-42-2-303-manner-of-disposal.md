@@ -1,0 +1,3 @@
+# Sec. 42-2-303. Manner of disposal.
+
+After the acceptance date, as defined in the disposal contract, it shall be a blight violation for any person who is authorized by this chapter to collect and transport domestic solid waste, to dispose of such domestic solid waste other than by delivering or causing the delivery of such domestic solid waste to the Authority at locations specified by the authority. Domestic solid waste which is not otherwise properly collected and disposed of shall not be collected and disposed of by any person other than by delivering such domestic solid waste to the Authority at locations specified by the Authority. (Code 1984, § 22-2-73; Ord. No. 15-02, § 1(22-2-73), eff. 9-27-2002; Ord. No. 35-04, § 1(22-2-73), eff. 12-1-2004)
