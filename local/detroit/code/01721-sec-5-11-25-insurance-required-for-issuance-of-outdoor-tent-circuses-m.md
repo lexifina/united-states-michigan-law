@@ -1,0 +1,26 @@
+# Sec. 5-11-25. Insurance required for issuance of outdoor tent circuses, menageries, and related shows license.
+
+(a) Prior to issuance of a license to conduct an outdoor tent circus, menagerie or related shows, the applicant shall file with the Buildings, Safety Engineering, and Environmental Department Business License Center a certificate of insurance that is signed by a duly authorized officer of a company which is authorized to write insurance in this state, certifying that a policy of insurance has been issued to the applicant and is in full force and effect, and that the premium thereon has been paid as required. Prior to issuance of the license, the applicant shall file with the Buildings, Safety Engineering, and Environmental Department Business License Center a true copy of the policy of insurance. Where the
+insurance premium is payable monthly, proper evidence of payment of the premiums shall be delivered to the Buildings, Safety Engineering, and Environmental Department Business License Center not later than the first day of each month.
+
+(b) Such policy of insurance shall name the City of Detroit as an additional insured, shall be commercial general liability insurance, known as broad form occurrence, shall have minimum limits in the amount of $1,000,000.00 for each occurrence and in the amount of $2,000,000.00 in the aggregate, and shall have excess liability in the amount of $3,000,000.00 for each occurrence and in the amount of $3,000,000.00 in the aggregate, for the payment of any loss resulting from liability imposed by law for bodily injury or death and for property damage incurred by a person and arising out of the operation, maintenance, or use of an outdoor tent circus, menagerie or related shows for which such license is issued.
+
+(c) Such policy of insurance shall contain a provision for a continuing liability thereunder to the full amount thereof, notwithstanding any recovery thereon, and that until the policy is revoked, as provided herein, the insurance company will not be relieved from liability on account of nonpayment of premium, failure to renew insurance at the end of the term, or any act or omission of the named insured.
+
+(d) Any insurance company whose policy has been filed in accordance with this section may file both with the Buildings, Safety Engineering, and Environmental Department Business License Center and with the Debt Management Section of the Office of Chief Financial Officer a notice of its intention to terminate and cancel such policy and give notice thereof to the named licensee, whereupon ten days after filing, such licensee shall cease to operate, or cause to be operated, such outdoor tent circus, menagerie, or related shows within the City, the insurance issued therefor shall be automatically revoked, and liability on such policy shall cease and terminate, provided, that the liability of the insurance company thereon for any act or omission of the licensee occurring prior to the effective date of cancellation shall not be thereby discharged or impaired.
+
+(e) Such policy of insurance shall be acceptable to and approved by the Corporation Counsel.
+
+(Code 1984, § 5-14-26; Ord. No. 11-04, § 1(5-14-26), eff. 4-7-2004)
+
+Sec. 5-11-26. Appointment of Director of Buildings, Safety Engineering, and Environmental Department Business License Center as agent required for issuance of outdoor tent circuses, menageries and related shows license.
+
+(a) Before a license for a circus, menagerie, or related shows that is required by this article shall be issued, the applicant shall file with the Buildings, Safety Engineering, and Environmental Department Business License Center a written instrument which nominates and appoints the Director of the Buildings, Safety Engineering, and Environmental Department Business License Center, or the Director’s designee, as the applicant’s true and lawful agent, with full power and authority to accept and acknowledge service of notice, or of process, for and on behalf of such applicant with respect to any matter or any action at law that is connected with, or is arising out of, such license or the insurance policy given that is required by this article or for the performance of any of the conditions of such insurance policy or for any breach thereof.
+
+(b) Such written instrument shall contain recitals to the effect that the applicant for such license consents and agrees to service of any notice or process which may be made upon such agent and, when so made, shall be held valid as if personally served upon the applicant, and that the applicant waives all claims or right of error by reason of such acceptance and acknowledgment of service or manner of service.
+
+(c) It shall be the duty of the Director of the Buildings, Safety Engineering, and Environmental Department Business License Center to deliver by certified mail, return receipt requested, a notice of the service of such process or notice to the licensee at the address shown upon the licensee’s license, and to the licensee’s sureties or insurers.
+
+(d) Every policy of insurance that is filed with the Buildings, Safety Engineering, and Environmental Department Business License Center shall contain a provision which consents to this section.
+
+(Code 1984, § 5-14-27; Ord. No. 11-04, § 1(5-14-27), eff. 4-7-2004)
