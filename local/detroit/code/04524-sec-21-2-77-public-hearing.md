@@ -1,0 +1,7 @@
+# Sec. 21-2-77. Public hearing.
+
+In cases of resource additions, demolitions, or new construction in a designated historic district, the Historic District Commission shall conduct a public hearing. The Historic District Commission may also conduct a public hearing on other historic preservation matters for informational purposes. All notices of public hearings shall be mailed to the applicant, all persons to whom any real property within 500 feet of any part of the premises in question is assessed, and the occupants or building managers within 500 feet of any part of the premises, all known property owner organizations, community organizations, and citizens district councils in the historic district or proposed historic district within which the premises is located, historic preservation societies in the City, including, but not limited to, any historic district associations, the Mayor, the City Council, the Historic Designation Advisory Board, the Buildings, Safety Engineering, and Environmental Department, The City Planning Commission, the Planning and Development Department and the Historical Department. The Historic District Commission shall conduct a public hearing no earlier than ten, nor more than 20 calendar days from the time the notice is mailed. Such notice shall include the time and place of the hearing and a general description of the nature of the work proposed.
+
+(Code 1964, § 28A-1-6; Code 1984, § 25-2-23; Ord. No. 15-04, § 1(25-2-23), eff. 5-7-2004)
+
+---
