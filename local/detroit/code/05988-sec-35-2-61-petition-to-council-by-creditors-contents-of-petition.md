@@ -1,0 +1,7 @@
+# Sec. 35-2-61. Petition to Council by creditors; contents of petition.
+
+(a) Any person having secured from employees of the City partial assignments of future wages on forms approved by the Corporation Counsel may petition the City Council for a resolution authorizing the Chief Financial Officer and the City Treasurer to honor such assignments, and to deduct from future biweekly payrolls the amounts stated therein. The petition shall be sworn to except for assignments made for the payments of union dues and shall set forth the name and address of the assignees, the consideration therefor, the name, address and retirement system number of the employees, the department or agency where employed and the amount to be deducted from the employees’ biweekly wages.
+
+(b) Such petition shall also state that the signatures appearing on such assignments are the signatures of the employees named thereon, and that same were secured voluntarily without any coercion or inducement, and except for assignments made for the payments of union dues, the petitioner will pay to the City a minimum amount per deduction, which is the estimated cost to be deducted by the Chief Financial Officer as established under Section 35-2-65 of this Code to defray the cost of handling such pay deductions, pursuant to the assignment provided for in this division.
+
+(Code 1964, § 16-6-1; Code 1984, § 13-4-1; Ord. No. 12-91, § 1(13-4-1), eff. 5-17-1991)
