@@ -1,0 +1,5 @@
+# Sec. 47-4-28. Same—Regulations.
+
+Persons having given such written notice shall be permitted to conduct their activities in or on the Detroit People Mover System with the number of persons, at the time, for the purpose, in the manner, and with the identification card, all as set forth in their respective written notices subject only to such restrictions as may be prescribed from time to time by the Detroit Transportation Corporation, provided, that any such restrictions shall be reasonable and appropriate and shall be prescribed only after a finding by the Detroit Transportation Corporation that the restrictions are necessary to avoid injury, or the likelihood of injury, to persons or property, or to ensure the safe, peaceful, and orderly use of the system by the public, and such restrictions shall be applied equally and without discrimination as to all persons who have given such written notice. A copy of any such restrictions and any explanatory diagrammatic attachments shall be furnished those persons affected.
+
+(Code 1984, § 58-7-28; Ord. No. 18-87, § 1(58-7-28), eff. 6-19-1987)
