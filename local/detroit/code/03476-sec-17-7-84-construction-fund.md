@@ -1,0 +1,13 @@
+# Sec. 17-7-84. Construction fund.
+
+(a) There shall be established and maintained a separate depository fund designated the construction fund. The City may designate separate accounts in the construction fund for different series of securities for administrative purposes and to better enable the City to comply with its tax covenants in supplemental actions regarding the exclusion from federal income taxation of interest on securities.
+
+(b) Amounts in the construction fund shall be applied solely in payment of the cost of repairs, extensions, enlargements, and improvements to the system and any costs of engineering, legal, bond insurance premiums, if any, and other expenses incident thereto, to the financing thereof.
+
+(1) Payments of the cost of repairs, extensions, enlargements and improvements to the system, either on account or otherwise, shall not be made unless the registered engineer in charge of such work shall file with the Commissioners a signed statement to the effect that the work has been completed in accordance with the plans and specifications therefor; that it was done pursuant to and in accordance with the contract therefor; that such work is satisfactory; and that such work has not been previously paid for.
+
+(2) Payment of the cost of engineering, legal, financial, bond insurance premium and other expenses incidental to financing, as provided for in this section, shall be made under such procedures as established by and upon submission of appropriate documentation to the Finance Director.
+
+(c) Any unexpended balance remaining in the construction fund may be used, in the discretion of the Commissioners, for meeting any reserve requirement or for further improvements, enlargements and extensions to the system if, at the time of such expenditure, such use is approved by the Michigan Department of Treasury, if such permission is then required by law. Any remaining balance after such expenditure shall be paid into the interest and redemption fund established for the securities of the priority of lien giving rise to such balance for the purpose of purchasing securities of such priority at not more than the fair market value thereof but not more than the price at which such securities may next be called for redemption or used for the purpose of calling such securities for redemption. The City may provide additional or different lawful uses for such unexpended balance or remaining balance by supplemental action of the Finance Director which shall be subject, nonetheless, to receipt of a bond counsel's opinion that such use is permitted by applicable law and will not adversely affect the tax exempt status of outstanding securities.
+
+(Code 1984, § 18-15-34; Ord. No. 01-05, § 14, eff. 2-7-2005)
