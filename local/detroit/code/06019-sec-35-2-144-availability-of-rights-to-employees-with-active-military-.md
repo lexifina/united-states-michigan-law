@@ -1,0 +1,5 @@
+# Sec. 35-2-144. Availability of rights to employees with active military service.
+
+(a) The rights and privileges of the division shall be granted only to regular classified City employees and to regular police officers who have served in, and received honorable discharge from, the active military services of the United States. A City employee’s discharge of release from active military service other than on honorable grounds shall result in such employee’s forfeiture of all rights and privileges granted by this division.
+
+(b) Leaves of absence that are granted under the provisions of the Charter, this Code, and the Human Resources Department rules as approved by the Civil Service Commission for City employees who are entering the active military services of the United States upon the declaration of war by Congress or during an emergency condition recognized by the issuance of a presenting proclamation or a presidential executive order shall be deemed to have been granted in accordance with the provision of this division and to confer the rights provided for in this division. (Code 1984, § 13-6-14; Ord. No. 19-01, § 1(13-6-14), eff. 11-13-2001)
