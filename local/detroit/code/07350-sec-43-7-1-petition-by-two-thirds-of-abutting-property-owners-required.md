@@ -1,0 +1,6 @@
+# Sec. 43-7-1. Petition by two-thirds of abutting property owners required; investigation and report by Planning and Development Department.
+
+A petition for the vacating of any dedicated alley or portion thereof in a residential area in the City shall be presented to the City Council by not less than two-thirds of the owners of the property abutting on such alley or portion thereof sought to be vacated who shall signify, in
+writing, their consent to the granting of such petition. Where property owners elect to keep the alley open either due to the need to gain access to their garages or for reasons verified and approved by the Director of the Department of Public Works, they shall be responsible for the cleanliness and maintenance of the alley. Where found in a littered condition, as defined under Sections 42-2-93 and 42-2-94 of this Code, the Director of the Department of Public Works is authorized to barricade said alley as the Director deems necessary. No action shall be taken by the City Council regarding petitions for alley conversion until a complete investigation and report thereon shall have been made by the Planning and Development Department.
+
+(Code 1964, § 58-5-1; Code 1984, § 50-6-1; Ord. No. 267-H, § 1(58-5-1), eff. 7-14-1978; Ord. No. 31-93, § 1(50-6-1), eff. 12-10-1993)
