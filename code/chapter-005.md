@@ -1,0 +1,9 @@
+## Chapter 5
+
+### EMERGENCY APPROPRIATIONS
+
+## APPROPRIATIONS FOR EMERGENCY PURPOSES
+
+### Act 120 of 1937
+
+5.1-5.5 Repealed. 1984, Act 431, Eff. Mar. 29, 1985.
