@@ -1,0 +1,153 @@
+## Chapter 692
+
+### JUDICIARY
+
+## Revised Statutes of 1846
+
+### R.S. of 1846
+
+692.1-692.20 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## FORECLOSURE OF MORTGAGES BY ADVERTISEMENT; ATTORNEY FEE
+
+### Act 133 of 1885
+
+692.31 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## FORECLOSURE OF MORTGAGES BY ADVERTISEMENT; DEFICIENCY JUDGMENTS
+
+### Act 143 of 1937
+
+692.51 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## MORTGAGE TRUSTS
+
+### Act 111 of 1931
+
+692.101-692.104 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## ESTATES OF DECEASED PERSONS, MINORS, AND INCOMPETENTS
+
+### Act 110 of 1925
+
+692.151-692.155 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## ARTESIAN AND FLOWING WELLS
+
+### Act 107 of 1905
+
+692.201-692.203 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## NUISANCES
+
+### Act 389 of 1925
+
+692.251-692.268 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## Revised Statutes of 1846
+
+### R.S. of 1846
+
+692.311-692.314 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## Revised Statutes of 1846
+
+### R.S. of 1846
+
+692.401-692.411 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## Revised Statutes of 1846
+
+### R.S. of 1846
+
+692.451 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## RECEIVERS OF MORTGAGED PROPERTY; PREVENTION OF WASTE
+
+### Act 171 of 1937
+
+692.501 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## RECEIVERS FOR CORPORATIONS
+
+### Act 147 of 1929
+
+692.551 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## RESTITUTION OF FUNDS BY COUNTY
+
+### Act 67 of 1956
+
+692.581 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## SALARIES OF CIRCUIT COURT CLERKS
+
+### Act 138 of 1949
+
+692.601,692.602 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## USE OF LETHAL GASES FOR FUMIGATION
+
+### Act 28 of 1952
+
+692.621-692.624 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## PRESERVATION OF PUBLIC UTILITY RECORDS
+
+### Act 37 of 1952
+
+692.641-692.643 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## DESTRUCTION OF PROPERTY BY MINORS
+
+### Act 45 of 1953
+
+692.661,692.662 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## SERVICE OF PROCESS ISSUED BY CIRCUIT COURT COMMISSIONERS
+
+### Act 164 of 1953
+
+692.671-692.676 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## COURT ADMINISTRATOR
+
+### Act 269 of 1952
+
+692.701-692.708 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## JUDICIAL MEETINGS
+
+### Act 195 of 1954
+
+692.721-692.724 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## BLOOD TESTS TO DETERMINE PATERNITY
+
+### Act 128 of 1954
+
+692.751-692.755 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## JUDICIAL ASSISTANTS TO COURTS
+
+### Act 17 of 1956
+
+692.801-692.803 Repealed. 1964, Act 256, Eff. Aug. 28, 1964.
+
+## EASTERN ORTHODOX AS MAJOR RELIGIOUS FAITH
+
+### Act 234 of 1957
+
+692.821-692.822 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## SUITS TO ADJUDICATE QUESTIONS OF OBSCENITY
+
+### Act 126 of 1958
+
+692.841-692.850 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
+
+## DEFENSE IN CIVIL ACTIONS RELATED TO SUSPECTED SHOPLIFTING
+
+### Act 182 of 1958
+
+692.861 Repealed. 1961, Act 236, Eff. Jan. 1, 1963.
