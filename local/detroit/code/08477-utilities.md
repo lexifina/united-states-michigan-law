@@ -1,0 +1,9 @@
+# UTILITIES
+
+(g) Upon the request of the Department, industrial users shall furnish information and records relating to discharges into the POTW. Industrial users shall make such records readily accessible to the Department at all reasonable times, and allow the Department to copy such records.
+
+(h) In the event the Department obtains samples, and analyses are made of such samples, a copy of the results of such analyses shall be promptly furnished upon written request by the industrial user’s authorized representative. When requested by the industrial user, the Department employee or representative shall leave with the user a portion of any sample of the user’s discharge taken from any sampling point on or adjacent to the premises for the user’s independent analysis. In cases of disputes arising over shared samples, the portion taken and analyzed by the Department shall be controlling unless proven invalid.
+
+(i) In addition to any other violation caused by the discharge described herein, in the event a single grab sample of the industrial user’s discharge is obtained by the Department, and then analyzed in accordance with 40 CFR Part 136, and found to contain concentrations of pollutants which are two or more times greater than the numeric limitations as listed in Section 48-2-64(b) of this Code, or as contained in the facility’s wastewater discharge permit, the industrial user shall implement its slug control plan, and shall provide a written report to the Department within 14 days, which describes the cause of greater concentration and provides a description of the means by which future discharge concentrations will be held to values of less than two times the limitation in the future.
+
+(Code 1984, § 56-3-63.1; Ord. No. 23-86, § 1(56-3-63.1), eff. 12-5-1986; Ord. No. 34-96, § 1(56-3-63.1), eff. 12-30-1996)
