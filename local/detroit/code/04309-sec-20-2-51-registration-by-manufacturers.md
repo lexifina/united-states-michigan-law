@@ -1,0 +1,7 @@
+# Sec. 20-2-51. Registration by manufacturers.
+
+(a) Each manufacturer of articles of bedding or filling material which are to be sold in the City and each person engaged in the sterilization of bedding or filling material, shall file an application with the Health Department for a registration number accompanied by an initial registration fee to be determined by the Health Department. This shall be in addition to all permits required by Division 4 or 5 of this article.
+
+(b) The Public Health Director shall register each applicant upon approval and adopt the registrant’s current uniform registration number, or assign the registrant a registration number, if necessary, which thereafter shall constitute the registrant’s identification record, and such registration shall not be used by any other person. The registration shall expire on the first December 31st following the date of issuance. Within 30 days following expiration, a registrant may apply for renewal of registration by submitting an application together with payment of a fee in an amount to be determined by the Health Department and approved by resolution of the City Council. If the application and fee are not submitted within 30 days following expiration of the registration, the applicant shall also pay a late fee in an amount as determined by the Health Department.
+
+(Code 1984, § 24-7-43; Ord. No. 24-92, § 1(24-7-43), eff. 8-24-1992)
