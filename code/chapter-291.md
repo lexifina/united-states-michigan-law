@@ -1,0 +1,21 @@
+## Chapter 291
+
+### STATE FAIRS
+
+## STATE FAIR COMMISSION
+
+### Act 100 of 1956
+
+291.1-291.11 Repealed. 1978, Act 361, Imd. Eff. July 22, 1978.
+
+## STATE FAIR AUTHORITY
+
+### Act 224 of 1962
+
+291.21-291.37 Repealed. 1974, Act 43, Imd. Eff. Mar. 13, 1974;—1978, Act 361, Imd. Eff. July 22, 1978.
+
+## STATE RECREATION AND EXHIBITS BUILDING AUTHORITY
+
+### Act 9 of 1963
+
+291.101-291.115 Repealed. 1964, Act 62, Imd. Eff. May 12, 1964.
