@@ -1,0 +1,87 @@
+## Chapter 329
+
+### COMMUNICABLE DISEASES
+
+## PREVENTION OF CHOLERA, DIPHTHERIA, AND OTHER COMMUNICABLE DISEASES
+
+### Act 230 of 1885
+
+329.1-329.7 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## STATE MEDICAL DIRECTOR
+
+### Act 293 of 1909
+
+329.51-329.55 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VACCINATION
+
+### Act 146 of 1879
+
+329.81 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## RABIES
+
+### Act 306 of 1909
+
+329.101-329.108 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## RABIES
+
+### Act 116 of 1903
+
+329.121 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VENEREAL DISEASES
+
+### Act 272 of 1919
+
+329.151-329.158 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VENEREAL DISEASES
+
+### Act 6 of 1942 (2nd Ex. Sess.)
+
+329.201-329.208 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VENEREAL DISEASES
+
+### Act 238 of 1969
+
+329.221 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VENEREAL PROPHYLACTICS
+
+### Act 276 of 1941
+
+329.251-329.255 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## VENEREAL DISEASES; CIGAR WORKERS
+
+### Act 353 of 1919
+
+329.271,329.272 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## TUBERCULOSIS
+
+### Act 314 of 1927
+
+329.401-329.405 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## IMMUNIZATION OF CHILDREN AGAINST DISEASE
+
+### Act 164 of 1949
+
+329.501-329.505 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## IMMUNIZATION OF CHILDREN AGAINST DISEASE
+
+### Act 169 of 1966
+
+329.521-329.526 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
+
+## SYMONS-OTTERBACHER RENAL DISEASE ACT
+
+### Act 96 of 1975
+
+329.551-329.557 Repealed. 1978, Act 368, Eff. Sept. 30, 1978.
