@@ -1,0 +1,9 @@
+## Chapter 471
+
+### UNION DEPOT COMPANIES
+
+## UNION RAILROAD STATIONS AND DEPOTS
+
+### Act 244 of 1881
+
+471.1-471.47 Repealed. 1993, Act 354, Imd. Eff. Jan. 14, 1994.
