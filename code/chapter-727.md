@@ -1,0 +1,9 @@
+## Chapter 727
+
+### SUPERIOR COURT OF GRAND RAPIDS
+
+## THE SUPERIOR COURT OF GRAND RAPIDS
+
+### Act 49 of 1875
+
+727.1-727.38 Repealed. 1964, Act 262, Imd. Eff. June 3, 1964.
