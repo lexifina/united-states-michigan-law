@@ -1,0 +1,9 @@
+## Chapter 564
+
+### FAIR HOUSING ACT OF 1968
+
+## FAIR HOUSING ACT OF 1968
+
+### Act 112 of 1968
+
+564.101-564.704 Repealed. 1976, Act 453, Eff. Mar. 31, 1977.
