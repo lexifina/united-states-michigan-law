@@ -1,0 +1,27 @@
+## Chapter 804
+
+### GIRLS' TRAINING SCHOOLS
+
+## MICHIGAN REFORM SCHOOL FOR GIRLS
+
+### Act 133 of 1879
+
+804.10-804.18 Repealed. 1949, Act 29, Eff. Sept. 23, 1949.
+
+## INDUSTRIAL HOME FOR GIRLS
+
+### Act 117 of 1893
+
+804.51-804.54 Repealed. 1949, Act 28, Eff. Sept. 23, 1949.
+
+## GIRLS' TRAINING SCHOOL
+
+### Act 183 of 1925
+
+804.101-804.113 Repealed. 1974, Act 150, Imd. Eff. June 12, 1974.
+
+## HOUSE OF GOOD SHEPHERD AT DETROIT
+
+### Act 271 of 1887
+
+804.151 Repealed. 1964, Act 256, Eff. Aug. 28, 1964.
