@@ -1,0 +1,69 @@
+## Chapter 307
+
+### FISHING
+
+## FREE PASSAGE OF FISH
+
+### Act 123 of 1929
+
+307.1-307.7 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## CONTAMINATION OF WATERS
+
+### Act 350 of 1865
+
+307.21-307.32 Repealed. 1963, Act 106, Eff. Sept. 6, 1963;—1994, Act 451, Eff. Mar. 30, 1995;—1995, Act 57, Imd. Eff. May 24, 1995.
+
+## FISHING WITH HOOK AND LINE
+
+### Act 121 of 1891
+
+307.41,307.42 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## MUSSELS
+
+### Act 261 of 1915
+
+307.51-307.61 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## FISHING FROM CERTAIN INLAND WATERS PROHIBITED
+
+### Act 14 of 1923
+
+307.71,307.72 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## FROGS
+
+### Act 156 of 1933
+
+307.101-307.106 Repealed. 1949, Act 64, Eff. Sept. 23, 1949;—1995, Act 57, Imd. Eff. May 24, 1995.
+
+## SPEARING OF FISH IN HOUGHTON LAKE PROHIBITED
+
+### Act 4 of 1939
+
+307.151 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## FISHING LAWS APPLICABLE TO ST. JOSEPH RIVER
+
+### Act 57 of 1931
+
+307.161 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## TAKING RAINBOW TROUT IN SOO RAPIDS AND ST. MARY'S RIVER
+
+### Act 194 of 1925
+
+307.171,307.172 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
+
+## TAKING OF CISCO BY GILL NETS
+
+### Act 247 of 1919
+
+307.201-307.204 Repealed. 1969, Act 117, Imd. Eff. July 29, 1969.
+
+## FISH HATCHERIES FOR RESTOCKING GREAT LAKES
+
+### Act 175 of 1956
+
+307.251-307.253 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
