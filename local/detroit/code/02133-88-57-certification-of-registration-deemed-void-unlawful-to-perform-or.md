@@ -1,0 +1,7 @@
+# 88.57. Certification of Registration deemed void; unlawful to perform or arrange performance of work.
+
+(a) Where a Sign Specialty Contractor License that is issued by the Michigan Department of Licensing and Regulatory Affairs or by a Michigan municipality which regulates Sign Specialty Contractor Licenses, expires, or is suspended or revoked by the Michigan Department of Licensing and Regulatory Affairs or by a Michigan municipality which regulates Sign Specialty Contractor Licenses, the Certificate of Registration for a Sign Specialty Contractor issued under Section 88.54 of this code is deemed void and the holder thereof shall not engage in the business, or act in the capacity, of a sign specialty contractor in the City of Detroit.
+
+(b) It shall be unlawful for any individual, partnership, firm, or corporation whose Certificate of Registration for a Sign Specialty Contractor is void to manufacture, install, maintain, connect, or repair electric sign wiring or devices, including directly-related wiring for electric signs that is electrically dedicated as a sign circuit beginning at the load side of the sign circuit disconnect, requiring such Certificate of Registration for its performance in the City, or to arrange for the performance of such work on a contractual basis, until such suspended or revoked license has been reinstated or reissued.
+
+(Code 1984, §§ 201.19, 201.20, 408.0; Ord. No. 26-94, § 1(201.19, 201.20, 408.0), eff. 12-20-1994)
