@@ -1,0 +1,6 @@
+# Sec. 8-15-13. Title and applicability.
+
+(a) This article shall be known as the Property Maintenance Code and establishes the minimum legal requirements for the maintenance, inspection and reinspection of all buildings, premises, and structures within the City.
+(b) The provisions of this article shall apply to all existing residential and non-residential buildings, premises, and structures and shall constitute minimum requirements and standards for such buildings, premises and structures, including facilities for light, ventilation, space, heating, sanitation, protection from the elements, life safety, safety from all hazards, and for safe and sanitary maintenance. This article shall govern the maintenance responsibility of owners, operators and occupants, the occupancy of existing premises and structures, and the administration, enforcement and penalties provided for in this article consistent with provisions of state law and of the 2019 Detroit City Code. Where, in a specific instance, different provisions of state law or of the 2019 Detroit City Code specify different requirements for any building, premises or structure, the most restrictive of any such provisions shall govern.
+
+(Code 1984, § 9-1-4; Ord. No. 18-03, § 1(9-1-4), eff. 7-18-2003)
