@@ -1,0 +1,15 @@
+## Chapter 316
+
+### HUNTING AND FISHING LICENSES
+
+## THE HUNTING AND FISHING LICENSE ACT
+
+### Act 86 of 1980
+
+316.101-316.902 Repealed. 1985, Act 97, Imd. Eff. July 18, 1985;—1986, Act 63, Imd. Eff. Mar. 27, 1986;—1993, Act 144, Imd. Eff. Aug. 16, 1993;—1995, Act 57, Imd. Eff. May 24, 1995.
+
+## GAME AND FISH LIFETIME LICENSE TRUST FUND
+
+### Act 94 of 1988
+
+316.1001-316.1008 Repealed. 1995, Act 57, Imd. Eff. May 24, 1995.
