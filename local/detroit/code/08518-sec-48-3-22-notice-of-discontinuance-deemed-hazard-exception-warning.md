@@ -1,0 +1,9 @@
+# Sec. 48-3-22. Notice of discontinuance deemed hazard; exception; warning.
+
+(a) A notice of discontinuance of utility service by any public utility, where the landlord is required under a rental agreement to provide such utility service, is hereby declared to constitute notice and *prima facie* evidence of an imminent threat and hazard to the health, safety, and welfare of the occupants of such rental dwelling, requiring immediate action to remove such threat and hazard.
+
+(b) A notice of discontinuance to a landlord by the Water and Sewerage Department shall not be cause, of itself, for the acceptance of rent by the Buildings, Safety Engineering, and Environmental Department or the creation of a special escrow account under Section 48-3-25 of this Code. If an escrow account has been created under Section 48-3-25 of this Code pursuant to a notice of discontinuance issued by a public utility, a subsequent notice of discontinuance of service by the Water and Sewerage Department shall entitle the Water and Sewerage Department to receive payments from such account and participate in the procedures established by and pursuant to this division in the same manner as a public utility.
+
+(c) Not less than ten days prior to the issuance of a notice of discontinuance under this section, a utility shall issue a warning to the utility’s customer that the rental dwelling account is delinquent, that a notice of discontinuance will be issued unless the account is paid or settled, and that failure to pay or settle the account could result in rental payments due under the landlord’s rental agreements with rental unit occupants being paid to an escrow account established by the Buildings, Safety Engineering, and Environmental Department.
+
+(Code 1984, § 56-4-22; Ord. No. 483-H, § 1(39-1-90.7), eff. 2-19-1982)
