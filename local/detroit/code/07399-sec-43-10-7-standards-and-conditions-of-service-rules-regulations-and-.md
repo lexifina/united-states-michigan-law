@@ -1,0 +1,3 @@
+# Sec. 43-10-7. Standards and conditions of service; rules, regulations, and rates.
+
+Under this division, the rates to be charged for natural gas within the City, and the standards and conditions of service and operation within the City, shall be the same as set forth in MichCon’s schedule of rules, regulations, and rates as applicable in the cities, villages, and townships where MichCon is now supplying natural gas service, or as shall hereafter be validly prescribed for the City under the orders, rules, and regulations of the Michigan Public Service Commission, or other authority having jurisdiction over the provision of such service within the City. (Code 1984, § 50-10-7; Ord. No. 22-95, § 1(50-10-7), eff. 9-17-1995)
