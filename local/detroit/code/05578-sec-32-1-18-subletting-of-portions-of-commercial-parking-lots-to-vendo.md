@@ -1,0 +1,5 @@
+# Sec. 32-1-18. Subletting of portions of commercial parking lots to vendors of goods, wares and merchandise.
+
+No licensee under this article shall sublet, sublease or otherwise permit any commercial parking lot, or any portion thereof, to be used by any vendor of goods, wares or merchandise or services for the conduct of such vendor’s business, unless the same is conducted in a permanent building or structure as required in Chapter 34 of this Code, *Peddlers, Solicitors, and Vendors*. (Code 1964, § 41-2-22; Code 1984, § 39-2-17; Ord. No. 03-86, § 1(39-2-17), eff. 3-28-1986)
+
+*Case law annotation*—There is a definite necessity for regulation of parking lots in a City the size of Detroit, and such regulation is within the powers granted the City by Home Rule City Act and the City Charter. The prohibition against operation of other businesses on a parking lot is for the public welfare, and a reasonable relationship exists between the prohibition and the evil sought to be remedied. *People v Litvin*, 312 Mich 57; 19 NW2d 485 (1945).
