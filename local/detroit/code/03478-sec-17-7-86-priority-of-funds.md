@@ -1,0 +1,7 @@
+# Sec. 17-7-86. Priority of funds.
+
+(a) Where amounts in the receiving fund are insufficient to provide for the current requirements of the operation and maintenance fund and each interest and redemption fund, including the reserve account, if any, therein, then any amounts or securities held in the surplus fund, the improvement and extension fund and the extraordinary repair and replacement reserve fund shall be credited or transferred, first, to the operation and maintenance fund and, second, to the particular interest and redemption fund, to the extent of the insufficiency therein from the aforesaid funds in the order listed.
+
+(b) Where any principal, and redemption premium, if any, of or interest on securities of the same priority of lien or any related ancillary obligations become due, whether on a stated or scheduled date, by reason of call for redemption or otherwise, and there are insufficient amounts for the payment thereof in the interest and redemption fund established for such securities and ancillary obligations after applying payments in the reserve account, if any, established for such securities, then there shall be applied to such payment amounts in each interest and redemption account established for securities of each lower priority of lien, beginning with the lowest priority of lien and proceeding seriatim in ascending order of priority of lien, until such payments are made in full.
+
+(Code 1984, § 18-15-36; Ord. No. 01-05, § 16, eff. 2-7-2005)
