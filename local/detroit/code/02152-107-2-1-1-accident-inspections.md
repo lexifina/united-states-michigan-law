@@ -1,0 +1,12 @@
+# 107.2.1.1 Accident inspections.
+
+The user of any system or equipment governed by the code shall immediately notify the Buildings, Safety Engineering, and Environmental Department of any accident involving personal injury, or damage to equipment, on or about or in connection with such system or equipment and shall afford the Department every facility for investigating such accident or damage. Where an accident involves the failure, breakage, damage or destruction of any part of the system or equipment, it shall be unlawful to use such system equipment until after an examination by a representative of the Department and approval of such system
+or equipment is granted by the Department for continual use, provided, that, when such system or equipment is repaired and placed in safe operating condition by a person deemed qualified by the Department to do so, such as an applicable licensed contractor, the system may be used pending such inspection where notice is given by such person to the Department not later than the next business day following the repair. It shall be the duty of the Department to make a prompt examination into the cause of such accident and to file in the Department records a full and complete report thereof.
+
+107.2.2.1 Pre-approval for Overtime Inspection. Pre-approval of overtime inspection shall be obtained for all services provided by the Buildings, Safety Engineering, and Environmental Department during periods other than regular working hours.
+
+107.3.4 Special Hydrostatic Pressure Tests. All high-pressure boilers, that are 25 years or older and have longitudinal lap seams, or that are 30 years or older, shall be subject to a special hydrostatic pressure test as described in the National Board Inspection Code, followed by an internal inspection, in the presence of an inspector from the Buildings, Safety Engineering, and Environmental Department. Thereafter, where determined necessary by the Department, the special hydrostatic pressure test shall be conducted approximately every three years.
+
+107.7 Reports of inspectors. The inspectors of the Buildings, Safety Engineering, and Environmental Department shall make a written report of each inspection and file same in the records of their Department. A copy of such report shall be mailed to the owner and, if applicable, to the contractor.
+
+(Code 1964, §§ 3.3, 4.0, 4.3, 4.4, 4.5, 5.2, 5.3, 801.3, 801.9; Ord. No. 705-G, § 1(3.3, 4.0, 4.3, 4.4, 4.5, 5.2, 5.3), eff. 7-4-1972; Ord. No. 390-H, § 1(801.3, 801.9), eff. 10-19-1980)
