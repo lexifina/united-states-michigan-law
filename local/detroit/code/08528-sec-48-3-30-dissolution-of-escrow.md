@@ -1,0 +1,5 @@
+# Sec. 48-3-30. Dissolution of escrow.
+
+A landlord desiring to end the collection of rents by the Buildings, Safety Engineering, and Environmental Department shall submit to the Buildings, Safety Engineering, and Environmental Department a statement issued by each utility that posted a notice of discontinuance of service, sworn to by an authorized representative of the utility, that the delinquent account upon which the notice of discontinuance of service was based has been paid or settled. Upon the submission of such sworn certificate, the Buildings, Safety Engineering, and Environmental Department shall promptly pay over all funds in the rental escrow account to the landlord upon the execution of an appropriate release to the City. The Buildings, Safety Engineering, and Environmental Department shall also notify, in writing, all tenants previously making their rental payments to the departments that the money in escrow has been released to the landlord and that no further payments should be made to the Buildings, Safety Engineering, and Environmental Department.
+
+(Code 1984, § 56-4-30; Ord. No. 483-H, § 1(39-1-90.15), eff. 2-19-1982)
