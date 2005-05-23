@@ -1,0 +1,3 @@
+# TAXATION
+
+order to reduce the number of owner-occupied residences whose real property taxes become delinquent. It is a priority of the City to increase property tax collection from owner-occupied residences before tax delinquency in an effort to prevent the loss of home ownership within the City and strengthen the tax base. It is the intent of this division to outline procedures which may be implemented by the City to reduce the number of owner-occupied residences transferred to the foreclosing governmental unit for nonpayment of property taxes. (Code 1984, § 18-9-121; Ord. No. 18-05, § 1(18-9-121), eff. 5-23-2005)
