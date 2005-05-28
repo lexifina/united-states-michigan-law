@@ -1,0 +1,5 @@
+# Sec. 50-12-394. Height; waiver of height restrictions on satellite television antennas.
+
+In those instances where an obstruction would affect the reception window of a proposed satellite television antenna, the enforcing official shall investigate, upon the applicant’s request, the proposed installation. Where a pre-inspection report of the Buildings, Safety Engineering, and Environmental Department conclusively verifies that a proposed satellite television antenna that would be located in the rear setback and would not exceeding 15 feet in height from established grade in any R1, R2, R3, R4, R5, R6, B1, or B2 District would be prevented from receiving a satellite signal due to an architectural obstruction or due to obstruction from trees on other zoning lots, the 15-foot height limitation shall be waived by the Department to allow the unobstructed reception of satellite television signals, provided, that the uppermost point of the satellite television antenna does not exceed 20 feet in height from established grade.
+
+(Code 1984, § 61-12-319; Ord. No. 11-05, § 1(61-12-319), eff. 5-28-2005)
