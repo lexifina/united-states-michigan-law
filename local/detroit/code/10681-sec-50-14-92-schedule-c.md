@@ -1,0 +1,5 @@
+# Sec. 50-14-92. Schedule C.
+
+Because Schedule C uses have widely varying parking demands, it is difficult to specify a single requirement. The off-street parking requirement for such uses shall be established by the Planning and Development Department based on estimates of parking demand, which may include recommendations of the Institute of Traffic Engineers (ITE), data collected from uses that are the same or comparable to the proposed use, or other relevant information. The Planning and Development Department may require that a parking study be prepared at the applicant’s expense. Said study shall provide analysis and justification for the proposed number of spaces to be provided. Parking studies shall document the source of data used to develop the recommendations. The Planning and Development Department shall review the submitted study along with any other traffic engineering and planning data that are appropriate and establish the off-street parking or loading requirements for the use proposed.
+
+(Code 1984, § 61-14-72; Ord. No. 11-05, § 1(61-14-72), eff. 5-28-2005)
