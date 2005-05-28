@@ -1,0 +1,5 @@
+# Sec. 50-14-157. Violations and revocation.
+
+Any modification or waiver of off-street parking that is approved under an alternative parking plan shall remain valid only as long as the conditions warranting the modification or waiver exist. Where the conditions that warranted the modification or waiver cease to exist, a show-cause hearing shall be held pursuant to Section 50-5-73 of this Code. At the hearing, the petitioner shall show cause why the alternative parking plan approval or other waiver or modification granted prior to adoption of the alternative parking plan provisions of this subdivision should not be revoked. Revocation of an alternative parking plan shall not preclude other remedies and enforcement actions which are available under this chapter. Specifically, violations of an approved alternative parking plan shall be considered violations of this chapter and subject to the enforcement and penalty provisions of Section 50-5-27 of this Code.
+
+(Code 1984, § 61-14-107; Ord. No. 11-05, § 1(61-14-107), eff. 5-28-2005)
