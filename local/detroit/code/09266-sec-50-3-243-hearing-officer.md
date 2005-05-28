@@ -1,0 +1,3 @@
+# Sec. 50-3-243. Hearing officer.
+
+The Buildings, Safety Engineering, and Environmental Department shall appoint a hearing officer with significant land use/urban planning qualifications to review conditional land use grant applications and make recommendations on such applications to the Director of the Department. For purposes of this section, the term "significant land use/urban planning qualifications" means: the receipt of a graduate-level degree in urban planning or a related field; or at least ten years' experience in a City or County agency, or acting as a consultant to a government agency in a position involving continuing responsibility for land use and zoning matters. (Code 1984, § 61-3-203; Ord. No. 11-05, § 1(61-3-203), eff. 5-28-2005)
