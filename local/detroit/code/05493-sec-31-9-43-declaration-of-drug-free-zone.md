@@ -1,0 +1,3 @@
+# Sec. 31-9-43. Declaration of drug-free zone.
+
+An area that is within 1,000 feet of a public day care center, elementary school, middle school, vocational school, secondary school, parochial school, public charter school, private charter school, community college, college, university, or public library, or, as these terms are defined in Section 31-9-41 of this Code, an arcade, outdoor recreation facility swimming pool, or youth center, or in and around public housing as defined in 42 USC 1437a(b)(1), is declared to be a drug-free zone. (Code 1984, § 38-11-42; Ord. No. 27-06, § 1(38-11-42), eff. 8-16-2006)
