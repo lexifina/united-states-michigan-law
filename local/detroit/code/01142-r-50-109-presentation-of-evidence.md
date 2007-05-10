@@ -1,0 +1,5 @@
+# R 50.109. Presentation of Evidence.
+
+When conducting a show cause hearing under Chapter 50 of the 2019 Detroit City Code, a Hearing Officer is not limited by the Michigan Rules of Evidence, except for evidentiary rules that pertain to privileges, which are governed by common law as modified by state statute or by court rule, provided, that a Hearing Officer may utilize, within his or her discretion, the Michigan Rules of Evidence as a guide when rendering a decision regarding the admission, or non-admission, of evidence. In addition, pursuant to Section 2-111 of the 2012 Detroit City Charter, a Hearing Officer is precluded from admitting any evidence where the admission would be contrary to the due process of law. Otherwise, a hearing Officer has sole discretion when ruling on the admission, or non-admission, of evidence including, but not limited to, cumulative, immaterial, impertinent, redundant, and repetitive evidence. Further, a Hearing Office may limit the amount of time allotted to each party for the presentation of opening statements and closing arguments.
+
+(R 50.109; Sec. I, eff. 5-10-2007)
