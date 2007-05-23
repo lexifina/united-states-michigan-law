@@ -1,0 +1,5 @@
+# R 2.405. Notification of Parties.
+
+Upon receipt of a complaint or the initiation of a Board investigation, the staff of the Board shall promptly notify the complainant and the public servant who is the subject of the complaint or investigation by first class mail. The notification shall include a brief outline of the procedure to be followed in the investigation and disposition of the matter, and notify the parties that they will be advised of the disposition of the matter. Where the Board initiates an investigation, the public servant who is the subject of the investigation shall be sent, via first class and certified mail, a written notice 1) that an investigation has been authorized and is taking place, and 2) which contains a summary of the basis for the possible violation(s). The staff of the Board shall simultaneously forward copies of the complaint to each member of the Board and to the City attorney in the Law Department who represents the Board.
+
+(R 2.405; Part 4, Sec. 5, eff. 5-23-2007)
