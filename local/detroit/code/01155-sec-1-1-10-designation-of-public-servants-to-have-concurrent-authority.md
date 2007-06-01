@@ -1,0 +1,9 @@
+# Sec. 1-1-10. Designation of public servants to have concurrent authority with police officers to enforce Code; authorization for public servants to issue and serve appearance tickets, citations, complaints, and notices.
+
+(a) Where any City department or agency that is specifically authorized by the Charter or by this Code to administer and enforce any provision of this Code, or any rule or regulation promulgated pursuant thereto, such City department or agency shall designate public servants employed by the City, who shall have concurrent authority with police officers, to enforce any provision of this Code, or any rule or regulation promulgated thereto, with respect to the particular class of offenses that the subject City department or agency is authorized to enforce.
+
+(b) Any public servant employed by the City who is designated by a City department or agency to enforce any provision of this Code, or any rule or regulation promulgated thereto, is hereby specially authorized to issue and serve upon a person an appearance ticket, a citation, a complaint, or other written notice with respect to a particular class of offenses of less than felony grade where the public servant has reasonable cause to believe that the person has committed an offense.
+
+(Code 1984, § 1-1-9(g); Ord. No. 20-97, § 1(1-1-9(f)), eff. 7-25-1997; Ord. No. 22-04, § 1(1-1-9(g)), eff. 7-23-2004; Ord. No. 15-07, § 1, eff. 6-1-2007)
+
+**Case law annotation**—City’s building inspectors lacked authority to issue appearance tickets absent ordinance conferring such authority, even though City’s general Charter provisions granted City all powers that it could possess under Michigan Constitution and laws; statute conferred authority to issue appearance ticket on public servants who were “specially authorized by law or ordinance” to do so. *People of City of Detroit v Sledge*, 223 Mich App 43; 565 NW2d 690 (1997).
