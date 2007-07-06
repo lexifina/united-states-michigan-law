@@ -1,0 +1,5 @@
+# Sec. 42-2-80. Penalty for failing to secure City or private solid waste collection containers and services.
+
+Any commercial establishment or industrial site failing to present documented proof of either City or private collection containers and services from a licensed private solid waste collector upon request of a representative of the Department of Public Works shall be in violation of Sections 42-2-74 and 42-2-77 of this Code which require documented evidence of collection arrangements with either the City or a licensed private solid waste collector, and shall be issued a blight violation notice. After notification to a licensed private solid waste collector of the nature of the violation and the intention to collect and dispose of approved or unapproved containers, the Department of Public Works shall be authorized to collect and dispose of such approved or unapproved containers, which violate this article, and issue a billing to the party responsible for the cost of such disposal.
+
+(Code 1984, § 22-2-61; Ord. No. 35-04, § 1(22-2-61), eff. 12-1-2004; Ord. No. 23-07, § 1(22-2-61), eff. 7-6-2007)
