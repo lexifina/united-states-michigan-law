@@ -1,0 +1,5 @@
+# Sec. 42-2-74. Commercial solid waste and industrial site solid waste.
+
+The Department of Public Works shall collect solid waste from commercial establishments and industrial sites subject to payment therefor as provided for in this article. Nothing contained in this article shall be construed to prohibit the party responsible for creating commercial solid waste or industrial site solid waste from entering into a contract with a licensed private solid waste collector. Commercial establishments and industrial sites shall maintain appropriate documentation on their premises confirming a solid waste collection agreement either with the Department of Public Works or with a licensed private solid waste collector. Private approved containers for the storage of commercial solid waste shall not be placed within 20 feet of any public right-of-way unless written approval has been obtained from the Director of the Department of Public Works.
+
+(Code 1984, § 22-2-55; Ord. No. 35-04, § 1(22-2-55), eff. 12-1-2004; Ord. No. 23-07, § 1(22-2-55), eff. 7-6-2007)
