@@ -1,0 +1,3 @@
+# Sec. 50-4-4. Former Development Plans Extinguished by Emergency Manager; custodian of plans.
+
+(a) Thirty-eight Development Plans that were adopted and amended between June 18, 1957 and December 16, 2009 pursuant to Section 74 of the Michigan Blighted Area Rehabilitation Act, being MCL 125.74, are listed in Table 50-4-4 of this Code. These Development Plans were contained in Chapter 2, Articles XI through LVI, of the 1964 Detroit City Code and incorporated by reference into the 1984 Detroit City Code through Section 1-1-7. During the pendency of the City's bankruptcy proceedings, the City's Emergency Manager issued Order No. 36, titled "Order to
