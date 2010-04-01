@@ -1,0 +1,4 @@
+# Sec. 50-4-43. Permit required for new use of buildings.
+
+No building or structure, or part thereof, shall be changed to or occupied by a use of a different kind or class, unless a building permit is first obtained for the new use. Notwithstanding the foregoing general building permit requirement, a building or structure, or part thereof, that was occupied by a Group "D" adult cabaret use as that kind of use was defined on November 1, 2009, may be placed on record by the Buildings, Safety Engineering, and Environmental Department, upon written request of the owner, as a Group "A" cabaret use, a Group "B" cabaret use, or a Group "C" cabaret use without obtaining a building permit for the different use.
+(Code 1984, § 61-4-33; Ord. No. 11-05, § 1(61-4-33), eff. 5-28-2005; Ord. No. 01-10, § 1(61-4-33), eff. 4-1-2010)
