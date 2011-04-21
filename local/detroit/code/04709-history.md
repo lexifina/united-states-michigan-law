@@ -1,0 +1,30 @@
+# HISTORY
+
+church house which have steeply pitched slate roofs and of the church which has transverse gables and a tall spire.
+
+(12) *Walls of continuity.* An overall wall of continuity is formed by the buildings that rim the park. Where buildings abut and are sited on the front lot line, particularly on West Adams Avenue, a strong wall of continuity within the streetscape is created. Historic decorative light poles along Woodward Avenue contribute to the continuity of that streetscape.
+
+(13) *Relationship of significant landscape features and surface treatments.* The Grand Circus Park is composed of two landscaped quarter circles bisected by Woodward Avenue, a major multi-lane thoroughfare. The Park is graded and planted with grass turf, trees, bushes and flower beds. The arrangement of pathways differs on each half of the semicircle but generally lead to a more-or-less central paved circle in which an ornamental fountain is located. Benches are located around the paths. Ramps to the underground parking garage and permanent access structures and/or ventilation structures relating to the parking garage are also located near the perimeter of the Park. A curb separates the Park from the wide public sidewalk surrounding it. The William Cotter Maybury Monument is located on the northwest corner of the east half of the Park and the Hazen S. Pingree Monument is located opposite it on the northeast corner of the west half of the Park, both near Woodward Avenue. On both corners of the Park, at its southern end at Woodward Avenue, are obelisks, two recent additions to the streetscape. The millennium bell, a polished aluminum sculpture, is located on the east side of the east half of the park. Tall fluted historic light poles with double hanging pendants and historic globes line Woodward Avenue. Similar poles with modern pendants are located on the sidewalks on Park Avenue and Adams Avenue. Traffic lights are of a modern variety. Buildings are generally located on their front lot lines and are directly adjacent to the public sidewalk. There are raised bed planting areas with stone retaining walls along the nave and front façade of the church. Concrete columns and tracks for the People Mover obscure the lower stories of the buildings from view at the southern end of the district.
+
+(14) *Relationship of open space to structures.* The major open space in the district is the Grand Circus Park, a passive recreational area across the street from the buildings that surround it. A parking garage under the surface of the Park necessitates the presence of street ramps and points of pedestrian access.
+
+(15) *Scale of façades and façade elements.* Individual building façades range from small in scale to large, with the majority being in the moderate range. Details within individual façades range from small to moderate in scale; the repetition of small scale detail is common. Signage is provided for above the ground floor storefront windows, often in a panel designed for such purpose and sometimes as part of a marquee. Rooftop sign structures also exist.
+
+(16) *Directional expression of front elevations.* While most buildings are vertical in dimension, they form horizontal rows where they abut. The front façade of the Central United Methodist Church is emphatically vertical due to the thrust of the front gable, Tudor-arched windows, and its corner tower and spire.
+
+(17) *Rhythm of building setbacks.* There are no setbacks due to the siting of all buildings on the front lot lines through-out the district.
+
+(18) *Relationship of lot coverages.* All buildings occupy their full parcels with the exception of two (2) buildings on West Adams Avenue: The Fine Arts Building at 44-58 West Adams Avenue and the building at 18-24 West Adams Avenue occupy slightly less. The Stroh Building at 28-36 West Adams Avenue and 25 West Elizabeth Street and Fine Arts Building at 44-58 West Adams Avenue extend across the alley above ground level to Elizabeth Street.
+
+(19) *Degree of complexity within the façades.* The degree of complexity ranges from very simple to moderately complex, depending on style and building type.
+
+(20) *Orientation, vistas, overviews.* Individual buildings are oriented toward the Grand Circus Park, with the exception of the Central United Methodist Church, which is oriented towards Woodward Avenue, and the Detroit Opera House, which is oriented towards Broadway and Madison Avenues. Corner buildings tend to have separate entrances oriented toward the side street.
+$\S 21-2-180$
+
+Dramatic vistas exist when looking toward the Park from the streets radiating from it. From Woodward Avenue, the vista opens up on approach to the Park. The overview is that of a half-round green space from which streets emanate like spokes.
+
+(21) Symmetric or asymmetric appearance. Most buildings are originally symmetrical in appearance above the first floor. Many were symmetrical on the first floor as well, depending on the position and number of storefront openings. Multiple changes to the storefronts have resulted in the creation of increased asymmetry on the lower levels. The Central United Methodist Church is symmetrical on its west façade.
+
+(22) General environmental character. The general character of the Grand Circus Park Local Historic District is that of a fairly intact assemblage of well-designed commercial buildings surrounding one of Downtown Detroit’s few public open spaces. It is located in the midst of other historic parts of downtown, including the Theater District, Capitol Park, Lower Woodward Avenue, and Harmonie Park. Development of major sports stadia to the northeast of the district and redevelopment of existing historic buildings to the south and southeast of the district have resulted in renewed interest and enthusiasm in the area. The Park is the most important element of the City’s Historic Woodward Plan and the area is strategically located for redevelopment.
+
+(Code 1984, § 25-2-143; Ord. No. 13-02, § 1(25-2-143), eff. 8-26-2002; Ord. No. 08-11, § 1(25-2-143), eff. 4-21-2011)
