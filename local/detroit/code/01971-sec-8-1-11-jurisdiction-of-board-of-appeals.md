@@ -1,0 +1,8 @@
+# Sec. 8-1-11. Jurisdiction of Board of Appeals.
+
+(a) In accordance with Section 14(1) of the Stille-DeRossett-Hale Single State Construction Code Act, being MCL 125.1514(1), the Construction Board of Appeals has jurisdiction over appeals from refusal by the Building Official, as defined in Section 8-1-3 of this Code, or his or her designee, to grant an application for a building permit, or makes any other decision pursuant or related to the Michigan Building Code, the Michigan Electrical Code, the Michigan Mechanical Code, the Michigan Plumbing Code, the Michigan Rehabilitation Code for Existing Buildings, the Michigan Residential Code, or the Michigan Energy Code.
+
+(b) In accordance with Section 14(2) of the Stille-DeRossett-Hale Single State Construction Code Act, being MCL 125.1514(2), the Construction Board of Appeals has jurisdiction over appeals from refusal by the Building Official, as defined in Section 8-1-3 of this Code, or his or her designee, to grant an application for a building permit, or makes any other decision pursuant or related to the Detroit Elevator Code, Detroit Manlifts Code, Detroit Material Hoists Code, Detroit Personnel Hoists Code or Detroit Powered Platforms Code. (Code 1964, §§ 1.1, 12-11-32.0, 101.3, 101.4; Code 1984, §§ 114.1, 12-11-32.0; Ord. No. 706-G, § 1(1.1), eff. 7-4-1972; Ord. No. 290-H, § 1(12-11-32.0), eff. 11-15-1978; Ord. No. 390-H, § 1(101.4), eff. 10-19-1980; Ord. No.
+$\S 8-1-11$
+
+604-H, $\S 1(101.3)$ , eff. 1-4-1985; Ord. No. 04-85, $\S 1(114.1)$ , eff. 2-8-1985; Ord. No. 23-85, $\S 1(12-11-32.0)$ , eff. 6-14-1985; Ord. No. 15-88, $\S 1(12-11-32.0)$ , eff. 9-21-1988)
