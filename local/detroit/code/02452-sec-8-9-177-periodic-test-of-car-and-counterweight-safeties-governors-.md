@@ -1,0 +1,9 @@
+# Sec. 8-9-177. Periodic test of car and counterweight safeties, governors, and oil buffers.
+
+(a) Car and counterweight safeties, governors, and oil buffers shall be periodically tested in accordance with Section 8.10.2.2.2(ii) of the ASME Code by holder of the Certificate of Registration, as defined in Section 8-9-11 of this Code, the owner of the equipment or his or her agent, or an unlimited-elevator contractor who is licensed by the City, provided, that such tests shall be performed by, or under, the immediate supervision of an unlimited-elevator journeyperson who is licensed by the City. Unless requested by the designated inspector of the Department, a test that is conducted under this section does not have to be performed in the presence of a designated inspector of the Department.
+
+(b) Car and counterweight safeties, governors, and oil buffers of all elevators, except private residence elevators, shall be tested at least once every 30 months, the tests alternating between no load in the car at one time and full load in the car at the other time using approved test weights.
+
+(c) The results of the test required under this section, including any defects found, shall be reported to the Department on a form furnished by the Department within 30 days of completion of the test. The report shall be signed by an unlimited-elevator journeyperson person who licensed by the City and is performing the test or under whose direct supervision the test is performed. The Department shall keep a record of all such tests.
+
+(d) It shall be unlawful for the holder of a Certificate of Registration as defined in Section 8-9-11 of this Code, or the owner of the equipment, to fail to have any test that is required to be performed under this section. (Code 1964, § 5.2; Ord. No. 307-H, § 1(5.2), eff. 3-2-1979; Ord. No. 568-H, § 1(5.2), eff. 11-9-1983)
