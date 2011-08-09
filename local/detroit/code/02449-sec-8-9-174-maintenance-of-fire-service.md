@@ -1,0 +1,3 @@
+# Sec. 8-9-174. Maintenance of fire service.
+
+All elevators provided with Firefighters' Emergency Operation shall be subjected to Phase I recall by use of the key switch and a minimum of one floor operation on Phase II at least once every 30 days. A written record of test results shall be maintained in the machine room or control room. The holder of the Certificate of Registration, as defined in Section 8-9-11 of this Code, or the owner of the equipment, shall notify the Department of any deficiencies in the Firefighters' Emergency Operation, any completed correction, and necessary updating of the maintenance record.
