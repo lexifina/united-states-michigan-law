@@ -1,0 +1,9 @@
+# Sec. 8-5-4. Additions to Section 103 of 2015 Michigan Plumbing Code, Department of Plumbing Inspection.
+
+In accordance with Section 8b(11) of the Stille-DeRossett-Hale Single State Construction Code Act, being MCL 125.1508b(11), the City adds to Section 103 of the 2015 Michigan Plumbing Code, Department of Plumbing Inspection, the following provisions, which were contained in the 1984 Detroit City Code prior to July 31, 2001, and concern administration and enforcement:
+
+103.4 Duties of employees. The employees of the Buildings, Safety Engineering, and Environmental Department Plumbing Division shall perform any proper assignment of duties made by the Building Official in the administration and enforcement of this code, or any work which may demand their services in an emergency.
+
+103.5 Restrictions for appointees, employees, and independent contractors. All appointees, employees, and independent contractors of the Buildings, Safety Engineering, and Environmental Department shall not engage in, or directly or indirectly be connected with, the furnishing of labor, materials, or appliances for the construction, alteration, or maintenance of a building or structure, or the preparation of plans or of specifications therefor, unless he or she is the owner of the building or structure, or engage in any work which conflicts with his or her official duties or with the interests of the Department. Employees and independent contractors shall not make inspections or perform any other Buildings, Safety Engineering, and Environmental Department responsibility on property or equipment that is wholly or partially owned by the employee or independent contractor, or by a member of the employee’s or independent contractor’s immediate family.
+
+(Code 1964, §§ 601.7, 12-11-11.6; Code 1984, § 12-11-11.6; Ord. No. 256-H, § 1(601.7), eff. 6-23-1978; Ord. No. 290-H, § 1(12-11-11.6), eff. 11-15-1978; Ord. No. 15-88, § 1(12-11-11.6), eff. 9-21-1988)
