@@ -1,0 +1,4 @@
+# Sec. 34-5-25. Surety bond required.
+
+No solicitor shall be licensed under this division until such applicant has filed a surety bond with the Buildings, Safety Engineering, and Environmental Department Business License Center in an amount of $5,000.00, which has been approved by the Corporation Counsel and is conditioned to indemnify, or reimburse, any person who has been cheated, wronged or defrauded by the licensee on the solicitation of a fire repair contract. Such reimbursement or indemnification shall only be made after conviction by a court of competent jurisdiction. Any license issued under this division wherein there is an outstanding, unsatisfied judgment shall be immediately revoked and no further license shall be issued to such person until such time as all outstanding judgments, which were obtained by reason of the solicitation of fire repair contracts, have been satisfied.
+(Code 1984, § 41-6-14; Ord. No. 01-13, § 1(41-6-14), eff. 2-5-2013)
