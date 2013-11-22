@@ -1,0 +1,11 @@
+# Sec. 47-5-39. License plate and date tab.
+
+(a) Upon the payment of the license fee, the Buildings, Safety Engineering, and Environmental Department Business License Center shall issue a license to the owner of the electric carriage or horse-drawn carriage together with a license plate to be securely affixed to a conspicuous and indispensable part of such electric carriage or horse-drawn carriage that shall clearly set forth the license number of such electric carriage or horse-drawn carriage.
+
+(b) The license plate issued to the licensee may be, at the discretion of the Director of the Buildings, Safety Engineering, and Environmental Department, a plate of a permanent nature with a replaceable date tab attached thereto, indicating the expiration date of the plate during each license year and the issuance of such a plate with such date tab to a person possessing such a plate, shall be deemed issuance of a license plate. Such license plate and the replaceable date tab to be issued from year to year to be attached thereto, shall be of such material, form, design and dimension, and set forth such distinguishing number or other identification marks as the Director shall prescribe.
+
+(c) The Director may continue, upon renewal of the license hereunder, the use of the license plate for as many additional license years as the Director, in the Director’s discretion, may determine; in which event the Director shall issue and deliver to the licensee a replaceable date tab as evidence of renewal of license, which shall be attached or affixed in such manner as the Director may prescribe by regulation. The failure to affix or display such date tab in a manner prescribed by the Director shall constitute a violation of this section.
+
+(d) In the event of the loss, mutilation or destruction of any license plate or date tab issued hereunder, the owner may file such statement and proof of facts as the Director shall require with a fee adopted in accordance with Section 47-5-33 of this Code at the Buildings, Safety Engineering, and Environmental Department Business License Center, and the Business License Center shall issue a duplicate or substitute license plate or date tab.
+
+(Code 1964, §§ 60-3-4, 60-3-13; Code 1984, § 58-3-36; Ord. No. 29-13, § 1(58-3-36), eff. 11-22-2013)
