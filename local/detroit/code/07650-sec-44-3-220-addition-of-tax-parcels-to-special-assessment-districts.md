@@ -1,0 +1,9 @@
+# Sec. 44-3-220. Addition of tax parcels to special assessment districts.
+
+(a) A special assessment district shall not be amended so as to add tax parcels to the existing district unless notice is provided to the record owners of both the tax parcels in the existing special assessment district and the tax parcels to be added to the existing special assessment district, and the City Council holds a public hearing regarding the addition of the tax parcels and approves the amended special assessment district. Where the property to be added to the special assessment district does not reduce the signatures on the original petition below the 51 percent threshold, no additional petition is needed. Where the property to be added to the special assessment district does reduce the signatures on the original petition below the 51 percent threshold, a supplemental petition shall be filed containing sufficient additional signatures of record owners. This section shall not apply to divisions, combinations, or changes in exempt status under Section 44-3-216 of this Code.
+
+(b) Where, after the hearing regarding the addition of tax parcels to the special assessment district, the City Council is satisfied that adding the additional tax parcels to the existing special assessment district is consistent with the purposes and requirements of this division, the Body shall adopt a resolution confirming the addition of the new tax parcels to the existing special assessment district, after which the Board of Assessors shall recalculate the tax parcel share for all tax parcels within the
+
+special assessment district based on the inclusion of the newly added tax parcels. Tax parcels added to an existing special assessment district shall have the same term as the existing special assessment district.
+
+(Code 1984, § 18-12-139; Ord. No. 07-14, § 1(18-12-139), eff. 6-9-2014)
