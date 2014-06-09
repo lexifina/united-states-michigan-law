@@ -1,0 +1,5 @@
+# Sec. 44-3-221. Continuation of special assessment district upon expiration of term.
+
+Where a designated neighborhood improvement organization wishes to continue an existing special assessment district beyond its term, it must take action to continue the special assessment district for an additional term in the same manner that a special assessment district is created pursuant to this division. The same designated neighborhood improvement organization does not need to serve as the designated neighborhood improvement organization during both the initial or subsequent term of a special assessment district and any additional term. To avoid a lapse in services, a designated neighborhood improvement organization may begin petitioning to initiate an additional term of a special assessment district prior to the expiration of the existing term subject to the requirement in Section 44-3-193(c) of this Code regarding the validity of signatures. An additional term of a special assessment district shall commence as of the expiration date of the existing term of the special assessment district.
+
+(Code 1984, § 18-12-140; Ord. No. 07-14, § 1(18-12-140), eff. 6-9-2014)
