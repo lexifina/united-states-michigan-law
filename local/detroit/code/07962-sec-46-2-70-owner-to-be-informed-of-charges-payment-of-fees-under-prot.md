@@ -1,0 +1,5 @@
+# Sec. 46-2-70. Owner to be informed of charges; payment of fees under protest.
+
+It shall be the duty of the officer or person in charge of any impounded vehicle to inform the owner or person claiming an impounded vehicle of the nature and circumstances of the violation on account of which such vehicle has been impounded. Where protest is made against the payment of any impounding or storage fee, the officer or person in charge of the vehicle pound shall mark upon the receipt evidencing payment of the impounding and storage fees the words "Paid Under Protest." In such case, it shall thereupon be the duty of the police officer having knowledge of the facts to forthwith institute the proper proceedings in the court having jurisdiction, charging the owner or driver of such vehicle with that violation for which the vehicle was impounded. On the disposition of the cause in the court having jurisdiction, it shall be the duty of the Chief of Police to refund to such person the fees paid under protest.
+
+(Code 1984, §§ 55-2-70, 55-14-10; Ord. No. 09-14, § 1(55-2-70), eff. 7-1-2014)
