@@ -1,0 +1,7 @@
+# Sec. 50-3-262. Application; ineligibility; exceptions.
+
+(a) *Generally*. Any person who owns or has an interest in the subject property may file an application to use or occupy such land as a conditional use in the zoning district where the land is situated. Such application shall be filed with the Buildings, Safety Engineering, and Environmental Department, together with tentative plans including, but not limited to, site plans, floor plans, and elevations as provided for in Division 5, Subdivision B, of this article.
+
+(b) *Ineligibility for application; exceptions*. Pursuant to Section 406(2) of the Michigan Zoning Enabling Act, being MCL 125.3406(2), a person is ineligible to apply for a conditional use where the person is delinquent in paying a civil fine, costs, or a justice system assessment imposed by the Blight Administrative Hearings Bureau under Chapter 3, Article II, of this Code, *Enforcement of Blight Violations*. This ineligibility does not apply to an applicant for a zoning authorization if the applicant became the owner of the property by foreclosure or by taking a deed in lieu of foreclosure as provided for in Section 406(3) of the Michigan Zoning Enabling Act, being MCL 125.3406(3). Further, this ineligibility does not apply if the zoning authorization will correct, in whole or in part, the blight violation that was the subject of the delinquent payment.
+
+(Code 1984, § 61-3-212; Ord. No. 11-05, § 1(61-3-212), eff. 5-28-2005; Ord. No. 38-14, § 1(61-3-212), eff. 10-16-2014)
