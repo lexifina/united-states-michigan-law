@@ -1,0 +1,3 @@
+# Sec. 46-4-49. Registered owner responsible for unlawful parking.
+
+Every person or entity in whose name a vehicle is registered shall be responsible for any violation of this chapter caused by the parking in violation hereof. It shall be no defense that the vehicle was parked illegally by another, unless proof is presented that the vehicle had been stolen and had not been returned to the registered owner by the date of the violation, or that the vehicle had been valet parked in accordance with Chapter 32, Article III, of this Code, Valet Staging and Parking. (Code 1984, § 55-4-69; Ord. No. 26-15, § 1(55-4-69), eff. 11-17-2015)
