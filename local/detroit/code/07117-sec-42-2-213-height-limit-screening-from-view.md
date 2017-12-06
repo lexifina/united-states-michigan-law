@@ -1,0 +1,5 @@
+# Sec. 42-2-213. Height limit; screening from view.
+
+The vertical distance from grade immediately adjacent to a pile to the highest point of that pile shall be no greater than 50 feet. The facility owner or operator shall install and maintain, or otherwise have available at the facility, equipment or devices used to measure the height of each pile, with the equipment or devices available for use by an inspector during any inspection or use by the owner or operator of the facility to demonstrate compliance with the height limit to the satisfaction of the inspector during any inspection. Piles shall be screened from view or adjacent rights-of-way and from view of properties adjacent to the facility at the level of the right-of-way or separated from the facility by a right-of-way if the properties are located in districts zoned residential, SD4, or PR in conformance with Chapter 50, Article XIV, Division 2, Subdivision D, in particular Sections 50-14-365 and 50-14-367 of this Code.
+
+(Code 1984, § 22-5-52; Ord. No. 32-17, § 1(22-5-52), eff. 12-6-2017)
