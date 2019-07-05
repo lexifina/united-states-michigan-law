@@ -1,0 +1,8 @@
+# Sec. 50-3-152. City Council.
+
+Within the following zoning districts, the City Council shall have the authority to review and approve site plans, after recommendation from the City Planning Commission: PD, PC, PCA, SD4 with three acres, or more, and SD5. The Water and Sewerage Department is authorized to participate in the review of all site plans. The City Planning Commission shall involve other such departments, as deemed necessary, for proper site plan review including, but not limited to, the Buildings, Safety Engineering, and Environmental Department and the Recreation Department; review of agricultural uses shall also include the Planning and Development Department, the Department of Public Works, and other departments and agencies as necessary. Any preliminary site plan approval by City Council shall be indicated by the adoption of a resolution, or in the case of a PD District by the passing of an ordinance. The City
+Council may delegate final site plan approval to the City Planning Commission, which shall act consistent with its bylaws with regard to those matters reserved for itself and those matters delegated to its staff. Permit applications for "change of use" not involving alteration to the building or premises are subject to review and approval only by the City Planning Commission staff.
+
+(Code 1984, § 61-3-142; Ord. No. 11-05, § 1(61-3-142), eff. 5-28-2005; Ord. No. 13-11, § 1(61-3-142), eff. 8-23-2011; Ord. No. 10-13, § 1(61-3-142), eff. 4-16-2013; Ord. No. 38-14, § 1(61-3-142), eff. 10-16-2014; Ord. No. 37-17, § 1(61-3-142), eff. 2-6-2018; Ord. No. 09-19, § 1(61-3-142), eff. 7-5-2019)
+
+Secs. 50-3-153—50-3-170. Reserved.
