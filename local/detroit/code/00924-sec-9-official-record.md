@@ -1,0 +1,5 @@
+# Sec. 9. Official Record.
+
+Within 30 calendar days of the hearing, or within 90 days of the hearing if the Office of Inspector General determines that additional information or investigative action is required, the Office of Inspector General shall prepare an official record of the hearing and close its file. If more than one administrative hearing is necessary, the Office of Inspector General shall close its file within 30 calendar days after the date of the last hearing or within 90 days if additional information or investigative action is required. The official record shall include the notice of hearing, Office of Inspector General final report, response from the affected agency or person, all documents submitted by the affected agency or person, and a transcript of the information presented at the hearing. One copy of the official record shall be provided to the affected agency or person and one copy shall remain in the Office of Inspector General file. (Part 3, Sec. 9, eff. 11-19-2015; amend. eff. 4-23-2020)
+
+---
