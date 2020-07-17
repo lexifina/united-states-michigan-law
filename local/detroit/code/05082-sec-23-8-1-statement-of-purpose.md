@@ -1,0 +1,7 @@
+# Sec. 23-8-1. Statement of purpose.
+
+It is the policy of the City to respect the rights of, and provide equal services to, all persons regardless of appearance, English-language proficiency, ethnicity, immigration status, manner of dress, national origin, age, height, weight, familial status, marital status, disability, physical characteristics, race, color, religious beliefs, sexual orientation, or gender identity or expression, or the perception of any identified characteristic to ensure the enforcement of rights under the United States Constitution, including due process and equal protection; to promote community safety; to encourage victims of crime and witnesses to cooperate with law enforcement authority, without regard to immigration status; to prevent bias-based policing; and to promote acceptance. In order to permit members of immigrant communities to access services that are provided by City government to which they are entitled, and to ensure that City public servants are acting consistent with federal law regarding local governments cooperating with federal immigration authorities, the City enacts this article as an effective way to guide City public servants in adhering to rights under the United States Constitution, including due process and equal protection, and under federal law, while protecting the safety and health of all members of the Detroit community.
+
+(Code 1984, § 27-9-1; Ord. No. 10-07, § 1(27-9-1), eff. 7-16-2007; Ord. No. 09-08, § 1(27-9-1), eff. 5-22-2008; Ord. No. 2020-11, § 1, eff. 7-17-2020)
+
+---
