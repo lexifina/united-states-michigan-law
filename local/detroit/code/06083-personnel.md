@@ -1,0 +1,9 @@
+# PERSONNEL
+
+(h) Maximum vacation leave. Any City appointee or employee who is governed by this division shall not be allowed to carry over more than 160 vacation leave hours on October 1st of any year, exclusive of any vacation leave time that is earned by any City appointee between July 1st and September 30th of the same year, or by any City employee between April 15th and September 30th of the same year.
+
+(i) City appointees and employees discharged for cause or separated from service for other reasons. City appointees and employees who are discharged for cause, who are absent without leave for five consecutive days and are not approved for personal, medical, or other leave that is made available by the City, or who resign their City employment in lieu of termination or discipline, shall be ineligible to receive any accrued vacation leave, provided, that, upon their written request, such appointees and employees may be paid their accrued vacation leave where their department director or agency head determines that the circumstances warrant such action and approves the request and the Chief Financial Officer concurs in the approval.
+
+(j) Deceased City appointees and employees. Upon the death of any City appointee or employee, payment for any unused vacation leave shall be made to the estate of the City appointee or employee.
+
+(k) Rehired City appointees and employees. Insofar as vacation leave privileges are concerned, any City appointee or employee who is rehired after resignation, discharge for cause, or retirement shall reenter City service, as the case may be, as a new City appointee or employee. (Code 1964, § 16-7-1; Code 1984, §§ 13-5-1, 13-5-3; Ord. No. 13-96, § 1(13-5-1), eff. 7-28-1996; Ord. No. 14-97, § 1(13-5-1), eff. 5-16-1997; Ord. No. 12-98, § 1(13-5-1), eff. 6-22-1998; Ord. No. 16-13, § 1(13-5-3), eff. 6-18-2013; Ord. No. 25-13, § 1(13-5-3), eff. 10-4-2013; Ord. No. 2020-19, § 1, eff. 7-20-2020)
