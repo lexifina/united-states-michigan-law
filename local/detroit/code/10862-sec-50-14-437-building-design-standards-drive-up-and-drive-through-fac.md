@@ -1,0 +1,5 @@
+# Sec. 50-14-437. Building design standards—Drive-up and drive-through facilities.
+
+Drive-up and drive-through facilities, including, but not limited to, restaurants and banks, are prohibited on zoning lots abutting a Traditional Main Street, except where the Planning and Development Department determines that the proposed development complies with all of the other requirements of the Traditional Main Street standards and is allowed by the underlying zoning designation or where located on the East Warren, West Warren, Van Dyke, and Grand River between Evergreen and Lahser or between Woodmont and Greenfield, or Lahser Traditional Main Street Overlay Areas. Driveways or vehicle stacking areas shall not be located between the building and the Traditional Main Street. No more than one driveway/curb cut shall be allowed on the Traditional Main Street.
+
+(Code 1984, § 61-14-287; Ord. No. 20-05, § 1(61-14-287), eff. 5-29-2005; Ord. No. 23-13, § 1(61-14-287), eff. 8-28-2013; Ord. No. 2020-21, § 1, eff. 8-8-2020)
