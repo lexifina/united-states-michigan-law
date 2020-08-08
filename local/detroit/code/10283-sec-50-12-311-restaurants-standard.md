@@ -1,0 +1,18 @@
+# Sec. 50-12-311. Restaurants, standard.
+
+Standard restaurants shall be subject to the spacing provisions of Section 50-12-131 of this Code and to the following requirements:
+
+(1) Such uses may include the sale of beer or alcoholic liquor for consumption on the premises and shall not constitute a regulated use; however, in the SD1 District, any such restaurant that includes the sale of beer or
+intoxicating liquor for consumption on the premises and that is adjacent to or across an alley from a lot containing a single-or two-family dwelling, which is located on a street other than a major thoroughfare, may be permitted only as a conditional use.
+
+(2) Points of vehicular ingress and egress shall be determined by the Department of Public Works Traffic Engineering Division;
+
+(3) Except as provided in Subsection (5) of this section, food consumption upon the premises outside the restaurant shall be prohibited and, where deemed advisable by the enforcing official to assure compliance with this prohibition, the premises shall be properly posted with signs stating that the consumption of food, frozen desserts, or beverages within vehicles parked upon the premises is unlawful and that violators are subject to fines as prescribed by law. A minimum of two such signs shall be posted within the building near the checkout counter of the restaurant and a minimum of four such signs shall be posted within the parking area so as to be clearly visible from all vehicles on the premises;
+
+(4) Drive-up, drive-through facilities may be provided in the B3 and B4 Districts only where approved as conditional uses and subject to the provisions for vehicle stacking in Article XIV, Division 1, Subdivision H, of this chapter. Where practicable, there shall be at least one temporary vehicle stopping space after the delivery window so motorists may prepare themselves for a safe exit onto the public roadway. In accordance with Article IX and Article XI of this chapter, in the B2, PCA, SD1, SD2 and SD4 Districts, such drive-through facilities are prohibited; this regulation may not be waived by the Board of Zoning Appeals. In the M2, M3, M4 and TM Districts, such drive-through facilities are permitted by right, subject to the provisions of Article XIV, Division 1, Subdivision H, of this chapter. Standard restaurants with drive-up or drive-through facilities are prohibited on any zoning lot abutting a Gateway Radial Thoroughfare; this regulation may not be waived by the Board of Zoning Appeals;
+
+(5) Designated outdoor eating areas, such as in a courtyard or on a roof or deck, may be provided in the B2, B3, or B4 District only where approved as conditional uses, except in a Traditional Main Street Overlay Area, where outdoor eating areas that are on the front or in front of the building shall be permitted on a matter of right basis. Such feature may be provided on a by-right basis in those other zoning districts where standard restaurants are permitted by right. Designated outdoor eating areas shall be added to the gross floor area of the building for purposes of computing off-street parking requirements. Outdoor eating areas shall not be designated in required parking areas; and
+
+(6) Any standard restaurant operating as a coffee house is subject to the licensing provisions of Chapter 5, Article V, of this Code, Coffee Houses and Concert Cafés.
+
+(Code 1984, § 61-12-229; Ord. No. 11-05, § 1(61-12-229), eff. 5-28-2005; Ord. No. 34-05, § 1(61-12-229), eff. 12-6-2005; Ord. No. 13-11, § 1(61-12-229), eff. 8-23-2011; Ord. No. 37-17, § 1(61-12-229), eff. 2-6-2018; Ord. No. 18-18, § 1(61-12-229), eff. 8-30-2018; Ord. No. 2020-21, § 1, eff. 8-8-2020)
