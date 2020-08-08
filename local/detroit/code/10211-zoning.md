@@ -1,0 +1,9 @@
+# ZONING
+
+(3) In the B2 District, establishments for the sale of beer or alcoholic liquor for consumption on the premises are permissible conditionally only if located inside a Traditional Main Street Overlay Area;
+
+(4) In the SD1 District, establishments for the sale of beer or alcoholic liquor for consumption on the premises shall be permitted on a by-right basis where such establishments do not exceed 3,000 square feet and are not adjacent to or across an alley from a lot containing a single-or two-family dwelling that is located on a street other than a major thoroughfare, and on a conditional basis where such establishments do exceed 3,000 square feet or are adjacent to or across an alley from a lot containing a single-or two-family dwelling that is located on a street other than a major thoroughfare; and
+
+(5) In the B2 District, establishments for the sale of beer or alcoholic liquor for consumption on the premises are not permitted either by right or as a conditional use in accordance with Article IX, Division 3, of this chapter, except where located in a Traditional Main Street Overlay Area; while such establishments are generally prohibited on land zoned B2 as a stand-alone use, standard restaurants, as defined in Section 50-16-362 of this Code, located on land zoned B2, may provide for the sale of beer or alcoholic liquor for consumption on the premises.
+
+(6) The gross floor area specifications set forth in this section may not be waived by the Board of Zoning Appeals. (Code 1984, § 61-12-161; Ord. No. 11-05, § 1(61-12-161), eff. 5-28-2005; Ord. No. 34-05, § 1(61-12-161), eff. 12-6-2005; Ord. No. 23-14, § 1(61-12-161), eff. 7-24-2014; Ord. No. 13-15, § 1(61-12-161), eff. 7-11-2015; Ord. No. 37-17, § 1(61-12-161), eff. 2-6-2018; Ord. No. 18-18, § 1(61-12-161), eff. 8-30-2018; Ord. No. 2020-21, § 1, eff. 8-8-2020)
