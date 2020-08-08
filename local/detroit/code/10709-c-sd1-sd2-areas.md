@@ -1,0 +1,6 @@
+# (c) SD1/SD2 Areas.
+
+In addition to the parking waiver granted for buildings under 3,000 square feet per Section 50-14-7(3) of this Code, on properties zoned SD1 or SD2, the Planning and Development Department may grant a waiver of the off-street parking requirements, for the first 3,000 square feet of pedestrian-oriented retail, service, or commercial uses. The Planning and Development Department shall have authority to consider such waiver, ensuring that the waiver will not be injurious to the adjacent or surrounding areas by creating or increasing traffic congestion or by disrupting traffic circulation. In the case where one building or development contains multiple retail, service or commercial uses, the total number of spaces that may be waived for a building or development using this waiver shall not exceed 45 spaces.
+(d) *Additional parking reductions and waivers.* Additional parking reductions and waivers are set forth in Section 50-14-7 and Section 50-14-163 of this Code.
+
+(Code 1984, § 61-14-103; Ord. No. 11-05, § 1(61-14-103), eff. 5-28-2005; Ord. No. 20-05, § 1(61-14-103), eff. 5-29-2005; Ord. No. 44-06, § 1(61-14-103), eff. 12-21-2006; Ord. No. 23-13, § 1(61-14-103), eff. 8-28-2013; Ord. No. 23-14, § 1(61-14-103), eff. 7-24-2014; Ord. No. 37-17, § 1(61-14-103), eff. 2-6-2018; Ord. No. 2020-21, § 1, eff. 8-8-2020)
