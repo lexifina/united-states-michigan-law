@@ -1,0 +1,14 @@
+# Sec. 4-4-39. Monument signs.
+
+(a) Permissibility. Monument signs are permissible only in high-density residential/mixed use sign districts, low-density commercial/institutional sign districts, high-density commercial/industrial sign districts, and recreation/open space sign districts.
+(b) *Number*. Not more than one monument sign is permissible on any premises, with the exception that in any low-density commercial/institutional sign district or high-density commercial/industrial sign district, where the premises frontage exceeds 200 linear feet, not more than one monument sign is permitted for each 20 feet of premises frontage, provided, that no two monument signs on the same premises may be located within 200 feet of each other.
+
+(c) *Area*. In any high-density residential/mixed use sign district or recreation/open space sign district, the area of each face of a monument sign must not exceed 12 square feet. In any low-density commercial/institutional sign district or high-density commercial/industrial sign district, the area of each face of a monument must not exceed 20 square feet, except that for any multi-tenant shopping center located in a portion of a low-density commercial/institutional sign district designated in the Detroit Master Plan of Policies as retail centers (CRC), the area of each face of one monument sign must not exceed 150 square feet.
+
+(d) *Height*. In any high-density residential/mixed use sign district or recreation/open space sign district, the height of any monument sign must not exceed six feet. In any low-density commercial/institutional sign district or high-density commercial/industrial sign district, the height of any monument sign must not exceed ten feet, except that for any multi-tenant shopping center located in a portion of a low-density commercial/institutional sign district designated by the Detroit Master Plan of Policies as retail centers (CRC), the height of a monument sign must not exceed 15 feet.
+
+(e) *Clearance*. In any high-density residential/mixed use sign district or recreation/open space sign district, the clearance of any monument sign must be not more than two feet. In any low-density commercial/institutional sign district or high-density commercial/industrial sign district, the clearance of any monument sign must not be more than four feet.
+
+(f) *Illumination*. Any monument sign may be illuminated, either internally or externally.
+
+(g) *Dynamic operation*. In any high-density residential/mixed use sign district or recreation/open space sign district, no monument sign may be dynamic. In any low-density commercial/institutional sign district or high-density commercial/industrial sign district outside the Central Business District, any monument sign may be dynamic, but not animated. In the Central Business District, any monument sign may be animated. (Ord. No. 2020-13, § 1, eff. 12-9-2020)
