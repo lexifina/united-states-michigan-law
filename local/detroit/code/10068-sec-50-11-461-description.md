@@ -1,0 +1,5 @@
+# Sec. 50-11-461. Description.
+
+The Development Improvement Area is a special area that is established to permit property owners in business or other areas to request City assistance in upgrading the external physical appearance of their area. The provisions allow for the employment of a design consultant to prepare a development-improvement plan, including such items as planting boxes or other "street furniture, lighting and lighting fixtures, building materials, finishes and colors, including building facade modernizations, improvements in parking and traffic facilities, all aspects of signs, an overall color scheme, an improved pedestrian circulation scheme, or any other visual or functional appurtenances for the district. Provision is also made for the establishment of a special assessment district to defray all or part of the costs of such improvement projects consistent with Article 8, Chapter 6, of the Charter.
+
+(Code 1984, § 61-11-361; Ord. No. 11-05, § 1(61-11-361), eff. 5-28-2005; Ord. No. 13-11, § 1(61-11-361), eff. 8-23-2011; Ord. No. 38-14, § 1(61-11-361), eff. 10-16-2014; Ord. No. 2020-12, § 1, eff. 12-9-2020)
