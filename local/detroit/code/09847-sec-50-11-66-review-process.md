@@ -1,0 +1,5 @@
+# Sec. 50-11-66. Review process.
+
+The exterior design, appearance, and location of any proposed building, or exterior alteration of any existing building, structure, or premises, or part thereof, including any exterior signs, and parking, loading or unloading areas within the PC Public Center District shall be reviewed by the Planning and Development Department and by the City Planning Commission to ensure harmony with the public center where it is located and consistency with the spirit, intent, and purpose of this chapter. A written report shall be filed with the City Council recommending approval or disapproval of the proposed use, facility or alteration, and recommending any changes deemed necessary to ensure conformity with the spirit, intent, and purpose of this district. In each case, the City Council shall approve, disapprove, or adjust said recommendation by adoption of a resolution. See Article III, Division 6, of this chapter.
+
+(Code 1984, § 61-11-76; Ord. No. 11-05, § 1(61-11-76), eff. 5-28-2005; Ord. No. 2020-12, § 1, eff. 12-9-2020)
