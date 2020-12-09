@@ -1,0 +1,7 @@
+# Sec. 4-4-21. Amortization.
+
+(a) Any sign, for which a permit, grant, or other approval has been issued prior to the effective date of this article, which is December 9, 2020, that is in compliance with all terms and conditions of such approval, but that does not conform to the provisions and standards of Divisions 2 through 7, of this article, shall not be subject to the dimensional standards and other substantive requirements of this article until January 1, 2030. Upon such date, each such sign shall be subject to all applicable requirements set forth in this chapter, notwithstanding any permit, grant, or other approval that has been issued under the authority of Chapter 50 of this Code, Zoning, or any provision allowing the persistence of any nonconforming use set forth in this Code.
+
+(b) Any sign, for which a permit, grant, or other approval has been issued under the authority of this chapter, that is in compliance with all terms and conditions of such approval, and that is rendered in violation of this chapter solely as a result of an amendment hereof, shall not be subject to the dimensional standards and other substantive requirements of this article for a period of ten years, commencing upon the effective date of such amendment. Upon the completion of such period, each such sign shall be subject to all applicable requirements set forth in this chapter, notwithstanding any permit, grant, or other approval that authorizes anything to the contrary.
+
+(Ord. No. 2020-13, § 1, eff. 12-9-2020)
