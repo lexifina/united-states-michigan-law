@@ -1,0 +1,28 @@
+# HISTORY
+
+(11) *Relationship of roof shapes.* The majority of buildings in the district have flat roofs that cannot be seen from the ground with the notable exception of Sheds 2, 3, and 5 that have long gabled roofs.
+
+(12) *Walls of continuity.* In the district, along the west side of Russell Street, four market sheds are sited in a linear fashion creating a wall of continuity running north-south. The linear progression of Sheds 2, 3, 4, and 5 create a continuous wall of market sheds. The vertical light standards, brown metal-concrete fencing, and young planted trees, where they exist, result in expressions of continuity in the overall landscape.
+
+(13) *Relationship of significant landscape features and surface treatments.* Landscape features of the district include surface treatments of asphalt paved parking lots, concrete-paved parking lots, and concrete-floored shed interiors. A significant new landscape feature in the district are the tall signs on the western roofs of Sheds 2, 3, and 5 bearing their names. A smaller, but similar, sign is above the Welcome Center, facing Adelaide Street. Grassy lawns are present near the Eastern Market Partnership Office Building that include multiple trees and shrubs planted around the building perimeter. A brick-paved plaza is south of the lawn. A parking lot island containing grass and two trees is centered in the parking lot north of Shed 5. There are dark brown vertical light standards, brown metal bollards and fencing at the entry of the parking lots, and street furniture such as brown portable solid waste containers, planters, and benches. At the western side of Shed 3 are colorful painted designs on the asphalt parking lots on each side of entry. Sculptures are minor landscape features in the district. The most significant sculptures include the tall chrome sculpture ("Erika's Dream") located at Alfred and Russell Streets, and the windmill in the DTE Foundation Plaza at Russell Street. A red sculpture ("Box") is located in the green space at the office structure at 2934 Russell Street. The DTE Foundation Plaza has aggregate concrete slabs centered within smooth concrete slabs. Sidewalks consist of slabs of naturally-colored gray concrete. Surrounding parking lots are either gray asphalt or larger slabs of naturally-colored gray concrete.
+
+(14) *Relationship of open space to structures.* Designed as a campus, buildings were sited to relate to each other and the spaces between them were based on the necessity of the logistics for the sheds to provide access for vendors as well as customers. Parking lots and paved areas for vehicular usage are now the primary function of the ample open space around and within the district.
+
+(15) *Scale of façades and façade elements.* The façades in the district range from small to large in scale. The ancillary market structures are generally scaled to be secondary to the larger-scaled shed structures with the notable exception of the Eastern Market Parking Structure. Elements and details are in proportion to their respective façades.
+
+(16) *Directional expression of front elevations.* The directional expression of individual front elevations varies throughout the district but, generally, the public market sheds tend to be vertical in expression, with the exception of Sheds 4 and 6 that do not have a front façade and that can be approached from any direction. The ancillary market structures are generally horizontally expressed.
+
+(17) *Rhythm of building setbacks.* The common setback of Sheds 2, 3, and 5 creates a rhythm along Russell Street as well as Shed 6 and the Parking Structure on Riopelle Street. The ancillary market buildings create a varying degree of setbacks within the historic district due to inconsistent orientation.
+
+(18) *Relationship of lot coverages.* The district is an irregular complex of structures, and buildings that are situated on adjacent, intersecting lots. Buildings are spaced to provide parking for vendors adjacent to the sheds and parking for patrons of the market. The buildings occupy approximately 50 percent of the district land.
+
+(19) *Degree of complexity within the façades.* In general, the façades feature a restrained degree of stylistic detail. They are straightforward in their fenestration and architectural detail resulting in a varying degree of complexity. However, a fair degree of complexity is found on Sheds 2 and 3, and the Welcome Center Building, due to their ornamentation.
+$\S 21-2-248$
+
+(20) Orientation, vistas, overviews. The ancillary market structures generally face the streets and are entered from the front façade, with the exception of the round building on Russell Street that has no specific orientation. The public market sheds generally have multiple entrances oriented to four directions parallel and perpendicular to the surrounding streets. The buildings within the district create an open and varied silhouette in comparison with the dense commercial district located directly adjacent on Russell, Riopelle, and Market Streets.
+
+(21) Symmetric or asymmetric appearance. While the public market sheds are highly symmetrical, the district as a whole is asymmetrical in appearance due to the variety of architectural styles and building types.
+
+(22) General environmental character. The district consists of a flat terrain overlaid with a grid-like pattern of streets. As a substantial operating public market, the buildings occupy multiple City blocks within a high-density commercial and retail area. The surrounding area also consists of low-density wholesale and industrial buildings.
+
+(Ord. No. 2021-12, § 1, eff. 4-1-2021)
