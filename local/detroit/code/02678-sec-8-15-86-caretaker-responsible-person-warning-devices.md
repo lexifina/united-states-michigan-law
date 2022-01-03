@@ -1,0 +1,8 @@
+# Sec. 8-15-86. Caretaker; responsible person; warning devices.
+
+(a) Where the owner of the rental property does not reside in the building, the owner shall designate a responsible person who resides in each building with a common entrance and eight or more dwelling units, seven or more sleeping rooms, or any combination thereof. The unit occupied by the responsible person shall be identified and the information posted in a visible place at the common entrance of the building, except for rental property that has a business office with posted regular office hours on site. Where there is no centralized business office and a number of buildings exist which are owned by the same rental property owner, the responsible person may be located in a remote location, provided, that the location of the responsible person is identified and posted in a conspicuous location at the common entrance of each building.
+(b) In addition, all Group R-1 multiple rental properties that neither are of fire-proof construction nor are protected with an approved sprinkler system or an approved, self-supervised and properly maintained automatic fire alarm system, that has sleeping accommodations for over 50 persons above the first floor, shall have one employee, and more if necessary, on duty at all times able to notify the tenants and the Fire Department in case of a fire or other emergency. There shall be at least one employee on duty at all times for this purpose for each 100 persons and for each next fraction of 100 persons in the building.
+
+(Code 1984, § 9-1-85; Ord. No. 18-03, § 1(9-1-85), eff. 7-18-2003; Ord. No. 2021-38, § 1, eff. 1-3-2022)
+
+*Editor’s note—See editor’s note, § 8-15-84.*
