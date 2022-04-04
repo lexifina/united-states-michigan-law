@@ -1,0 +1,16 @@
+# Sec. 4-4-82. Entertainment District; boundaries and zones.
+
+(a) The Entertainment District consists of the area within the boundary beginning at the intersection of the Southbound Fisher Freeway Service Drive and Woodward Avenue and continuing to Sproat Street, then to Clifford Avenue, then to the Southbound Fisher Freeway Service Drive, then to Woodward Avenue, then to the Northbound Fisher Freeway Service Drive, then along the westerly line of the parcel known as 28 West Montcalm Street, then along the westerly line of the parcel known as 2211 Woodward Avenue, then along the westerly line of the parcel known as 2125 Woodward Avenue, then along the westerly line of the parcel known as 54 West Elizabeth Street then along the westerly line of the parcel known as 25 West Elizabeth Street, then along the east-west alley parallel to and south of West Elizabeth Street to the easterly line of Witherell Street, then to Broadway Street, then to Randolph Street, then to East Lafayette Street, then to Southbound Chrysler Service Drive, then to Gratiot Avenue, then to Brush Street, then to Beacon Street, then to St. Antoine Street, then along the northern line of the parcel known as 1900 St. Antoine Street, then along the easterly line of the parcel known as 2000 St. Antoine Street, then to Montcalm Street to the easterly line of the parcel known as 430 East Fisher Freeway Service Drive, then to the Northbound Fisher Freeway Service Drive, then to Woodward Avenue, excluding the church located at 50 East Fisher Freeway Service Drive, and then to the point of beginning.
+
+(b) The Entertainment District comprises four unique zones, each described as follows:
+
+(1) Zone 1: Entertainment Core. The entertainment core consists of the premises, or frontages thereof, that abut Witherell Street between Adams Avenue and Montcalm Street, Montcalm Street between Witherell Street and Brush Street, Brush Street between Montcalm Street and Beacon Street, and Adams Avenue between Montcalm Street and Brush Street.
+
+(2) Zone 2: Theater District. The theater district consists of the premises, or frontages thereof, that abut Montcalm Street, Columbia Street, and Elizabeth Street, each between the western boundary of the Entertainment District and Witherell Street; Woodward Avenue between the east-west alley parallel to and south of West Elizabeth Street and the Southbound Fisher Freeway Service Drive; Broadway Street between Witherell Street and John R Street; Madison Street between Witherell Street and Brush Street; Brush Street between Mechanic Street and Beacon Street; and Henry Street between Park Avenue and Clifford Avenue.
+(3) Zone 3: Woodward North Corridor. The Woodward north corridor consists of Woodward Avenue between the North Fisher Freeway Service Drive and Sproat Street.
+
+(4) Zone 4: Entertainment Buffer. The entertainment buffer consists of the premises, or frontages thereof, within the Entertainment District that are not included in the Entertainment Core, the Theater District, or the Woodward North Corridor.
+
+(c) Adjustment or waiver under Section 4-4-22 of this Code of the boundaries set forth in this section is prohibited.
+
+(Ord. No. 2020-13, § 1, eff. 12-9-2020)
