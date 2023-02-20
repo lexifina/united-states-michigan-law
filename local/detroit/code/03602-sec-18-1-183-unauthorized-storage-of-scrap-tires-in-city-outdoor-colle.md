@@ -1,0 +1,3 @@
+# Sec. 18-1-183. Unauthorized storage of scrap tires in City outdoor collection sites prohibited.
+
+Unless in compliance with the requirements of this division, persons are prohibited from owning, maintaining, leasing, operating, or managing any City outdoor collection site for the storage of any scrap tires where the number of scrap tires equaling 30 or more but fewer than 500 are accumulated on a parcel or adjacent parcels of real property, which is not associated with a retail tire operation. (Code 1984, § 19-1-72; Ord. No. 26-08, § 1(19-1-72), eff. 12-2-2008; Ord. No. 2023-7, § 1, eff. 2-20-2023)
