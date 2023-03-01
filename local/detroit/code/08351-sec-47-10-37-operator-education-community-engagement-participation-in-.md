@@ -1,0 +1,18 @@
+# Sec. 47-10-37. Operator education; community engagement; participation in mobility initiatives.
+
+(a) Each owner of a shared fleet shall provide, through its digital platform, mobile applications, docking stations and other comparable means, educational communications to operators of its shared electric personal mobility devices to facilitate their compliance with applicable provisions of this article. Specific topics may include technical specifications of electric personal mobility devices, best practices for safe operations, applicable traffic safety requirements, and applicable parking requirements.
+
+(b) The Department of Public Works may host, from time to time, community outreach and engagement activities for various mobility-related purposes, such as promoting the use of electric personal mobility devices, increasing accessibility of electric personal mobility devices and other mobility alternatives, or providing operator and traffic safety education. Such activities may include town hall meetings, meetings with neighborhood organizations, attendance at neighborhood special events, and direct communications to residents. Each owner shall participate, upon request by the Department, in such activities. The Department shall provide the owner reasonable advanced notice of any such activities and other information necessary to enable the owner's meaningful participation.
+
+(c) The Department of Public Works may conduct, from time to time, surveys for various mobility-related purposes, such as better understanding residents' transportation preferences. Such surveys will be in digital format and may be distributed through various means, among others, the City's website, email, and social media. Each owner of a shared fleet shall promote, upon request by the Department, such surveys, for example by providing access to such surveys via its digital platform, website, or other means. The Department shall provide the owner reasonable advanced notice of any such survey, including links to access the survey and other information necessary to enable the owner's compliance with this subsection.
+
+(d) The Department of Public Works may develop, from time to time, pilot programs and other special initiatives to demonstrate various mobility-related technologies or policies involving electric personal mobility devices. Each owner of a shared fleet shall participate, upon request by the Department, in such initiatives. The Department shall provide the owner reasonable advanced notice and other information necessary to enable the owner's meaningful participation. The owner's deployment of shared electric personal mobility devices as part of such an initiative are not subject to, and may not be counted against, any fleet size limits set forth in its shared mobility permit and will not impact the number of electric personal mobility devices, which it is authorized to deploy as part of its normal operations.
+
+(c) The City and the owners of shared fleets shall each be responsible for their own costs and expenses of participation in any community outreach and engagement activities, pilot programs, or other initiatives authorized by this section.
+
+(d) The owner of a shared fleet will have no obligation to participate in any community outreach and engagement activities, pilot programs, or other initiatives authorized by this section if, based on the information provided by the Department, the owner can reasonably
+$\S 47-10-37$
+
+demonstrate that its participation would be impractical for reasons other than the incurrence of reasonable costs arising from such participation.
+
+(Ord. No. 2023-11, § 1, eff. 3-1-2023)
