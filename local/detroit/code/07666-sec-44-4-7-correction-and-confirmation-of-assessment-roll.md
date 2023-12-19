@@ -1,0 +1,11 @@
+# Sec. 44-4-7. Correction and confirmation of assessment roll.
+
+(a) The Board of Review shall hear and determine all appeals in a summary manner and correct any errors which the Body may discover in the assessment roll, shall place thereon the names of any persons and the descriptions of any property not already assessed and assess the same, and may increase or diminish any assessment as the Body sees fit, provided, that the Board of Review shall not increase any assessment without giving a reasonable opportunity to persons owning or having charge of the same, if known, to appear and object thereto. Hearings on appeals shall be held at such time, date, and place as the Board of Review shall specify as soon as practicable after the appeal has been filed. The Board of Review may adopt, change, or amend the same assessment roll in whole or in part.
+
+(b) After due consideration thereof, such roll shall, on or before the first Monday in April, or such other date as may be subsequently required by law, be fully and finally confirmed by the Board of Review, and shall remain as the basis, according to property valuation, of all taxes to be levied and collected in the City until another assessment shall have been made and confirmed as provided for in this division. In the event that any date set forth in this division falls on a Sunday or legal holiday, such time shall be extended to the next succeeding business day.
+
+(c) The secretary shall keep a permanent record of the proceedings of the Board of Review and all resolutions and decisions of the Board. The record shall be filed with the City Clerk following the final meeting of the Board specified in Subsection (b) of this section.
+
+(d) The City of Detroit must adhere to the State Tax Commission’s guidance in depreciating the value of real residential property. If the Assessor deviates from the Commission’s standard depreciation recommendations to recognize extremely exceptional or poor maintenance, the Assessor must state the decision clearly in the "Notes" portion of the property record card.
+
+(Code 1964, § 21-7-5; Code 1984, § 18-9-7; Ord. No. 423-H, § 1(21-7-5), eff. 2-22-1981; Ord. No. 2023-45, § 1, eff. 12-19-2023)
