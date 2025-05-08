@@ -1,0 +1,14 @@
+# Sec. 5-4-26. Insurance required for issuance of a license.
+
+(a) Prior to issuance of a carnival license, the owner shall file with the Buildings, Safety Engineering, and Environmental Department Business License Center a true copy of a certificate of insurance signed by a duly authorized officer of a company which is authorized to write insurance in the State of Michigan to the effect that a policy of commercial general liability insurance, known as broad form occurrence, has been issued to the owner, that the policy is in full force and effect, and that the premium thereon has been paid as required along with a true copy of the policy of insurance. Where the insurance premium is payable monthly, proper evidence of payment of the premiums shall be delivered to the Buildings, Safety Engineering, and Environmental Department Business License Center not later than the first day of each month.
+
+(b) Such policy of insurance shall insure the owner against loss resulting from liability imposed by law for bodily injury or death and for property damage incurred by a person arising out of the ownership, maintenance, or use of a carnival that has minimum limits in the amount of $1,000,000.00 per occurrence and in the amount of $2,000,000.00 in the aggregate, and that has excess liability in the amount of $3,000,000.00 for each occurrence and in the amount of $3,000,000.00 in the aggregate, and shall name the City of Detroit as an additional insured.
+
+(c) Such policy of insurance shall contain a provision for a continuing liability thereunder to the full amount thereof, notwithstanding any recovery thereon, and that until the policy is revoked, as provided herein, the insurance company will not be relieved from liability on account of nonpayment of premium, failure to renew insurance at the end of the year, or any act or omission of the named insured.
+
+(d) Any insurance company whose policy has been filed in accordance with this section may file both with the Buildings, Safety Engineering, and Environmental Department Business License Center and with the Debt
+Management Section of the Office of Chief Financial Officer a notice of its intention to terminate and cancel such policy and give notice thereof to the named owner, whereupon after ten days after such filing such licensee shall cease to operate or cause to be operated such carnival within the City, the insurance issued therefor shall be automatically revoked, and liability on such policy shall cease and terminate, provided that the liability of the insurance company thereon for any act or omission of the licensee occurring prior to the effective date of cancellation shall not be thereby discharged or impaired.
+
+(e) Such policy of insurance shall be acceptable to and approved by the Corporation Counsel.
+
+(Code 1984, § 5-8-25; Ord. No. 11-04, § 1(5-8-25), eff. 4-7-2004)
