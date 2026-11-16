@@ -1,0 +1,3 @@
+# Sec. 50-14-415. Building orientation.
+
+Except as otherwise expressly required or unless necessary to avoid site access through an alley adjacent to a residential zoning district, the front or side façade shall face the public street that abuts the front property line and, to the maximum extent practicable, be set back not more than 60 feet from said street. To the maximum extent practicable, the main entrance shall face the public street that abuts the front property line or face a connecting walkway with a direct pedestrian connection to the public street that abuts the front property line. Examples of possible building orientations are suggested in, but not limited to, Figures 50-14-415(a), (b), and (c).
