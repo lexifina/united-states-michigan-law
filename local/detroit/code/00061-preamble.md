@@ -1,0 +1,3 @@
+# PREAMBLE
+
+We, the People of Detroit, do ordain and establish this Charter for the governance of our City, as it addresses the needs of all citizens and affirms our commitment to the development and welfare of our youth, our most precious treasure; instituting programs, services and activities addressing the needs of our community; fostering an environment and government structure whereby sound public policy objectives and decisions reflect citizen participation and collective desires; pledging that all our officials, elected and appointed, will be held accountable to fulfill the intent of this Charter and hold sacred the public trust; acknowledging our blessings from God, we pray our efforts will be accepted.
