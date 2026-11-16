@@ -1,0 +1,7 @@
+# Sec. 50-4-44. Meaning of "different class or type."
+
+For zoning purposes, one use shall be considered of a different class or type from any other use, whenever those two uses are distinctly defined or distinctly specified in the lists of permitted uses in the several zoning districts:
+
+(1) For example, open use of the land for "parking lots or parking areas for the storage or parking of operable motor vehicles" shall be considered as a different class or type of use than the open use of land for "open storage of equipment or supplies for building or construction contractors" because the two uses are distinctly specified in the zoning district use lists. Therefore, even in districts where in this example both the uses are permitted as a matter of right, the change in the use of the land from one use to the other shall require a building permit;
+
+(2) Conversely, where a land use, which intentionally embraces a number of different possible businesses or operations, such as "stores of a generally recognized retail nature," is specified in this chapter, a change from one business or operation to another business or operation within that same type or class, shall not require a building permit. For example, for zoning purposes, the change from a store which sells new clothing to a store which sells new household appliances shall be considered as a change within the same type or class and shall
