@@ -1,0 +1,7 @@
+# Sec. 44-3-105. Advance payments required; refund of payments when improvement cancelled.
+
+The Board of Assessors shall transmit the tentative assessment roll under this division to the City Treasurer. The City Treasurer shall proceed to collect, in advance, ten percent or more of the assessable cost of the proposed improvement, provided, that such advance payment of ten percent or more of the assessable cost of the proposed improvement shall not be required when parking facilities are initiated by the City Council without petition and, further provided, that the City Treasurer shall not accept from any person more than the total amount shown on the tentative special assessment roll against the property actually owned by such person. If such ten percent or more is not paid within 60 days after the receipt of the tentative special assessment roll from the Board of Assessors, the City Treasurer shall report such deficiency to the City Council. The City Council may order the improvement cancelled and the deposits refunded by the City Treasurer to the persons making such deposits. If the ten percent or more of the assessable cost of the improvement is collected by the City Treasurer within 60 days after the City Treasurer shall have received the tentative special assessment roll, the City Treasurer shall notify the City Council to that effect.
+
+(Code 1964, § 21-10-34; Code 1984, § 18-12-76)
+
+---
