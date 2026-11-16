@@ -1,0 +1,3 @@
+# 111.2 Certificate of Registration required.
+
+As provided for in Section 41(4) of the State Plumbing Act, being MCL 338.3551(4), it shall be unlawful for any person to engage in the business, or to act in the capacity, of a plumbing contractor within the corporate limits of the City of Detroit without first obtaining a Certificate of Registration from the Buildings, Safety Engineering, and Environmental Department. A Certificate of Registration shall not be issued to any person unless such person is licensed as a plumbing contractor by the Michigan Department of Licensing and Regulatory Affairs in accordance with Section 21 of the State Plumbing Act, being MCL 338.3531.
