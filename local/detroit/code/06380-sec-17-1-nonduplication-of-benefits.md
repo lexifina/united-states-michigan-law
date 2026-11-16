@@ -1,0 +1,3 @@
+# Sec. 17.1. Nonduplication of Benefits
+
+If any Member is a participant in another defined benefit pension plan, retirement system or annuity plan sponsored by an Employer (including Component II of this Retirement System) and the Member is or becomes entitled to accrue pension benefits under such plan or retirement system (including Component II of this Retirement System) with respect to any period of service for which he is entitled to accrue a benefit under Component I of this Retirement System, such Member shall not be eligible to accrue or receive payment of a benefit under Component I with respect to such period of service.
