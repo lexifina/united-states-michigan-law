@@ -1,0 +1,3 @@
+# Sec. 10.6. Call For Absent Council Member.
+
+In order to achieve a quorum in a situation deemed an emergency by the President, and if supported by a majority of the members present, the President shall have the power to send a member of the City Council’s Executive Protection Detail with a written order defining the emergency and a request that the member come to the meeting. In this instance “emergency” is defined as any vote, which delayed, will threaten the public health, safety or welfare of the citizens of Detroit. This rule shall not apply to a Council Member who has been excused. Before an officer is dispatched, every other method shall be used to contact the member.
