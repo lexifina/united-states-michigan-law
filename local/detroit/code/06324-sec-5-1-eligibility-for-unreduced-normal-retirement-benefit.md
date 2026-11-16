@@ -1,0 +1,3 @@
+# Sec. 5.1. Eligibility for Unreduced Normal Retirement Benefit
+
+Any Member who attains his Normal Retirement Date while employed by the City may retire upon written application filed with the Board setting forth the date on which the Member desires to be retired. The date of retirement shall be effective as of the first day following the later of (i) the Member’s last day on the City payroll, or (ii) the date the Member executes and files an application for retirement, notwithstanding that the Member may have separated from Service during the notification period. Such a Member shall be entitled to receive an unreduced Retirement Allowance calculated as provided in Section 6.1 and payable in a form of payment selected by the Member pursuant to Section 8.1.
