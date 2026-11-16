@@ -1,0 +1,3 @@
+# Sec. 48-1-26. Same—When due and payable; penalties and interest.
+
+The entire assessment under this division shall be due and payable 30 days from the first publication of such notice. If the assessment shall not be paid within such 30 days, interest at the rate of one-half of one percent per month and a penalty of one percent per month from the due date until paid shall be added thereto, such interest to be added the first day of each month. The interest and penalties that are provided for by this article shall be credited to the specific fund to which the cost of the improvement is to be charged in accordance with Section 48-1-22 of this Code. (Code 1964, § 65-2-6; Code 1984, § 56-2-24)
