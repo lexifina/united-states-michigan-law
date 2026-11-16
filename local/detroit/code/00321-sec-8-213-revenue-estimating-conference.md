@@ -1,0 +1,3 @@
+# Sec. 8-213. Revenue Estimating Conference.
+
+The Directors of the Finance Department, Budget Department, Auditor General, and City Council’s Fiscal Analysis Division shall hold a revenue estimating conference two times per year. The revenues under consideration shall include all general fund, solid waste fund, and risk-management fund revenues, and revenues of enterprise agencies that require a general fund subsidy. The parties shall also compile and consider any and all outstanding delinquent receivables in the possession of City agencies, departments and entities and, in conjunction with Corporation Counsel, recommend to the Mayor and City Council the most efficient means to collect this revenue, which may include collection procedures by the Law Department.
