@@ -1,0 +1,3 @@
+# Sec. 9.2.1. Budget, Finance, and Audit Committee.
+
+The Budget, Finance and Audit Standing Committee shall be referred all matters pertaining to and concerning bond issues, taxes, fees and other revenue measures. The Budget, Finance and Audit Committee shall be referred the annual budget and official compensation schedule. The Budget, Finance, and Audit Committee may hold a public hearing on the Mayor and Finance Department’s directives to each department for the annual budget after the instructions are released. The following shall be under the jurisdiction of this committee: Budget, Finance, Financial Review Commission, Office of Chief Financial Officer, Auditor General, and all other departments and issues listed in Section 9.2.
