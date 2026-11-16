@@ -1,0 +1,21 @@
+# Sec. 21-2-236. Cass-Henry Historic District.
+
+(a) An historic district to be known as the Cass-Henry Historic District is established in accordance with the provisions of this article.
+
+(b) This historic district designation is certified as being consistent with the Detroit Master Plan of Policies.
+
+(c) The boundaries of the Cass-Henry Historic District, as shown on the map on file in the office of the City Clerk, are as follows:
+
+Beginning at the intersection of the center line of Cass Avenue with the center line of Henry Street; thence westerly along the center line of Henry Street to its intersection with the west line, extended, of Lot 13 of Block 77, Subdivision of Part of Cass Farm, Liber 1, Page 74 of Plats, Wayne County Records; thence southerly along said extended west line to its intersection with the center line of the east-west alley running between Cass Avenue and Second Avenue; thence easterly along said center line to its intersection with the center line of the north-south alley running between Henry Street and the Fisher Freeway Service Drive; thence northerly along said center line to its intersection with the south line, extended, of Lot 5 of Block 77, Subdivision of Part of Cass Farm, Liber 1, Page 74 of Plats, Wayne County Records; thence easterly along said extended south line to its intersection with the center line of Cass Avenue; thence northerly along said center line to the point of beginning. (Legal Description: Lots 5-13 of Block 77, Subdivision of Part of Cass Farm, Liber 1, Page 74 of Plats, Wayne County Records).
+
+(d) The elements of design, as defined in Section 21-2-2 of this Code, are as follows:
+
+(1) *Height.* Apartment buildings in the district are three or four stories tall, with height increased by high basements and parapet walls. The only commercial building in the district is one story tall with a high parapet.
+
+(2) *Proportion of buildings’ front façades.* Front façades of apartment buildings are either slightly taller than wide or slightly wider than tall and often occupy deep lots, resulting in side elevations that are often substantially wider than tall. The apartment building at 2467 Cass Avenue, located on a corner lot, features a prominent secondary façade on Henry Street that is wider than tall. The front façade of the single commercial building in the district is wider than tall, featuring multiple storefront openings.
+
+(3) *Proportion of openings within the façades.* Openings typically amount to between 20 percent and 35 percent of the front façade on apartment buildings. Openings containing sash windows, taller than wide, predominate, and they are sometimes arranged in groupings, which are square or wider than tall. The single commercial building at 447 Henry Street appears to feature wide storefront windows, though these have been obscured. Door openings are typically larger in scale than window openings. Primary entrance openings of the apartment buildings in the district are centered on the first floors of the principal façades and vary in form, sometimes featuring arched entryways. The original storefront openings of the single commercial building have been covered up and the original window and door arrangement altered.
+
+(4) *Rhythm of solids to voids in front façades.* Though there is a slight variance from one building to the next, the overall impression is one of regular, repetitive openings arranged horizontally within façades. All of the façades are symmetrically arranged with regular rhythms of fenestration and are divided into bays vertically and by floors horizontally. The main entrance of each apartment building is centered on the principal façade.
+
+(5) *Rhythm of spacing of buildings on streets.* Rhythm of spacing on streets is generally determined by setbacks from side lot lines. The overall character of the district is one of densely clustered structures separated by narrow side yards. The westernmost four buildings in the district have similar, but not identical, widths, once a component of a streetscape providing a very regular rhythm; this rhythm has since been interrupted by building demolitions. The easternmost three buildings are more varied in width. There is a general regularity in the widths of subdivision lots, though the building at 2467 Cass Avenue sits on a wider lot.
