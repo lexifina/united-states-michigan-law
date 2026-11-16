@@ -1,0 +1,3 @@
+# Sec. 9.2.1.3. Committee Expansion.
+
+The Budget, Finance, and Audit Committee shall be comprised of three members except during the Budget Review period. After the Mayor delivers his annual budget message, the Budget, Finance, and Audit Committee shall expand and be comprised of all City Council Members serving. During the Budget Review period, the expanded Budget, Finance, and Audit Committee may meet daily to review and conduct departmental budget hearings and to hold Executive Sessions to finalize City Council’s changes to the proposed Budget. The President shall chair these expanded Committee meetings.
