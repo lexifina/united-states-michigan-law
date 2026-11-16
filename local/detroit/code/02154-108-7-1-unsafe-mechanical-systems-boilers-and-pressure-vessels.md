@@ -1,0 +1,3 @@
+# 108.7.1 Unsafe mechanical systems, boilers, and pressure vessels.
+
+A mechanical system, boiler, or pressure vessel that is unsafe, constitutes a fire or health hazard, or is otherwise dangerous to human life, as regulated by this code, is hereby declared as an unsafe mechanical system, boiler, or pressure vessel. Use of a mechanical system, boiler, or pressure vessel regulated by this code constituting a hazard to health, safety or welfare by reason of inadequate maintenance, dilapidation, fire hazard, disaster, damage or abandonment is hereby declared an unsafe use. Such unsafe equipment and appliances are hereby declared to be a public nuisance and shall be abated by repair, rehabilitation, demolition or removal.
