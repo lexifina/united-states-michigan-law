@@ -1,0 +1,3 @@
+# Sec. 50-11-467. Notice to proceed.
+
+When all assessments have been collected, the City Council shall notify the appointed designer to proceed with the preparation of the improvement plan and cost estimate, and to submit the same to the Planning and Development Department which shall investigate, in conjunction with petitioners, the practicality and feasibility of the proposed improvements and report to the City Council its recommendation regarding the acceptability of the project and what portion of the cost thereof, if any, should be paid by the City. Where the City Council approves the plans and cost estimate, the Body shall forward them to the Board of Assessors and request that the office prepare a benefited district
