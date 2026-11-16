@@ -1,0 +1,5 @@
+# Sec. E-19. Determination of City’s Annual Contribution
+
+(a) For the period commencing July 1, 2014 and ending June 30, 2023, the Employer shall make only those contributions to the Retirement System as are set forth in the Plan of Adjustment. The exclusive sources for such contributions shall be certain pension related, administrative and restructuring payments received from the Detroit Water and Sewer District, a portion of the State Contribution, certain DIA Proceeds, a portion of the Assigned UTGO Bond Tax Proceeds and certain revenues from City departments, the Detroit Public Library and the Detroit Regional Convention Facility Authority (all as defined in the Plan of Adjustment).
+
+(b) For Fiscal Years beginning on and after July 1, 2023, the annuity and pension reserve liabilities for Members, retirees, and beneficiaries, shall be actuarially evaluated as set forth in this Article for each division as is accounted for separately pursuant to Section E-18(h)(2) of this Component II of the Combined Plan.
