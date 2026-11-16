@@ -1,0 +1,5 @@
+# Sec. 43-4-7. Public Lighting Department may require wires to be insulated; method of laying conduits generally.
+
+All operating and conducting mains and wires in the City shall be thoroughly and securely insulated with a material of sufficient thickness and durability to be not easily abraded or injured mechanically and impervious to water where deemed necessary by the Public Lighting Department. All conduits laid in streets, avenues, and other highways shall be in a line parallel with the curbline thereof at such distance from the curbline, or where the curbline should be, as designated by the Department of Public Works and to a depth as designated by the Department of Public Works. All conduits laid in private rights-of-way shall be located and placed at depths to be designated by the Department of Public Works. All service wires shall be connected only with a main laid in a conduit in the alley or at the side of the street nearest to the building into which it is desired to conduct such service wires.
+
+(Code 1964, § 45-1-6; Code 1984, § 42-1-6)
