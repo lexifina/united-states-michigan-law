@@ -1,0 +1,3 @@
+# Sec. 7.5-309. Employees.
+
+The Office of Inspector General shall include an Inspector General and such deputies, assistants and other employees as deemed necessary by the Inspector General. The Office of Inspector General staff shall include, at a minimum, attorneys, investigators and auditors who are certified public accountants. The Inspector General may hire, promote, discipline and remove employees of the office, assign duties to the employees and supervise the performance of those duties. The staff of the office may include persons who are both subject to, and exempt from, Article 6, Chapter 4, of this Charter.
