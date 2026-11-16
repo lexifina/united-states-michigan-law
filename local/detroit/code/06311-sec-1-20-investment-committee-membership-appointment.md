@@ -1,0 +1,9 @@
+# Sec. 1.20. Investment Committee; Membership; Appointment
+
+The Investment Committee shall consist of seven (7) members, determined as follows:
+
+(1) Five independent members, two of whom must be residents of the State of Michigan, and none of whom may be a party-in-interest with respect to the Retirement System, as defined in Section 38.1132d(4) of the *Public Employee Retirement System Investment Act, as amended, MCL 38.1132 et seq.* Each independent Investment Committee member shall have expert knowledge or extensive experience with respect to either (a) economics, finance, or institutional investments, or (b) administration of public or private retirement plans, executive management, benefits administration or actuarial science. At least one of the independent Investment Committee members shall satisfy the requirements of (a) above and at least one of the independent Investment Committee members shall satisfy the requirements of (b) above. The initial independent Investment Committee members shall be selected by mutual agreement of the appropriate representatives of the State of Michigan, the City and the Board, in consultation with the Foundation for Detroit’s Future (the “Foundation”), and shall be named in the Plan of Adjustment. If one or more of the five initial independent Investment Committee members are not selected by mutual agreement prior to confirmation of the Plan of Adjustment, then the United States Bankruptcy Court, Eastern District of Michigan shall designate such number of independent Investment Committee members as is necessary to bring the number of independent Investment Committee members to five (5);
+
+(2) One Retiree who is a Retiree member of the Board of Trustees who shall be appointed by the Board; and
+
+(3) One employee who is an active employee member of the Board of Trustees who shall be appointed by the Board.
