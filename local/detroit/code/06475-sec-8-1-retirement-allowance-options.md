@@ -1,0 +1,26 @@
+# Sec 8.1. Retirement Allowance Options
+
+(1) Until the date the first Retirement Allowance payment check is issued, any Member may elect to receive a Straight Life Retirement Allowance payable throughout life, or the Member may elect to receive the Actuarial Equivalent of the Straight Life Retirement Allowance computed as of the effective date of retirement, in a reduced Retirement Allowance payable throughout life, and nominate a Beneficiary, in accordance with the options set forth below:
+
+(a) **Option One. Modified Cash Refund Annuity.** A Retiree will receive a reduced Retirement Allowance for as long as he or she lives, provided that if the Retiree dies before payment of the Accumulated Mandatory Employee Contributions made to the Retirement System on and after July 1, 2014 has been received in an aggregate amount equal to, but not exceeding the Retiree’s Accumulated Mandatory Employee Contributions at the time of retirement, the difference between said Accumulated Mandatory Employee Contributions and the aggregate amount of annuity payments already received, shall be paid in a single lump sum to a Beneficiary nominated by written designation duly executed by the Member and filed with the Board. If there is no such designated Beneficiary surviving said Retiree, any such difference shall be paid to the Retiree’s estate.
+
+(b) **Option Two. Joint and One Hundred Percent Survivor Allowance.** Upon the death of a Retiree who elected a Joint and One Hundred Percent Survivor Allowance, one hundred percent of the Member’s reduced Retirement Allowance shall be paid to and continued throughout the life of the Beneficiary nominated by written designation duly executed and filed with the Board prior to the date the first payment of the Retirement Allowance becomes due.
+
+(c) **Option "A". Joint and Seventy-Five Percent Survivor Allowance.** Upon the death of a Retiree who elected a Joint and Seventy-Five Percent Survivor Allowance, seventy-five percent of the Member’s reduced Retirement Allowance shall be continued throughout the life of and paid to the Beneficiary nominated by written designation duly executed by the Member and filed with the Board prior to the date the first payment of the Retirement Allowance becomes due.
+
+(d) **Option Three. Joint and Fifty Percent Survivor Allowance.** Upon the death of a Retiree who elected a Joint and Fifty Percent Survivor Allowance, fifty percent of the Member’s reduced Retirement Allowance shall be continued throughout the life of and paid to the Beneficiary nominated by written designation duly
+executed by the Member and filed with the Board prior to the date the first payment of the Retirement Allowance becomes due.
+
+(e) Option "B". Joint and Twenty-Five Percent Survivor Allowance. Upon the death of a Retiree who elected a Joint and Twenty-Five Percent Survivor Allowance, twenty-five percent of the Member's reduced Retirement Allowance shall be continued throughout the life of and paid to the Beneficiary nominated by written designation duly executed by the Member and filed with the Board prior to the date the first payment of the Retirement Allowance becomes due.
+
+(2) Joint and Survivor Optional Forms of Payment. The Joint and Survivor Optional Forms of Payment provided under the Retirement System shall be made available in either the standard form or the pop-up form, as follows:
+
+(a) Standard Form. Under the Standard Form, the reduced Retirement Allowance shall be paid throughout the lifetime of the Retiree.
+
+(b) Pop-up Form. Under the Pop-up Form, the reduced Retirement Allowance shall be paid throughout the lifetime of the Retiree and the designated Beneficiary. In the event of the death of the designated Beneficiary during the lifetime of the Retiree, the amount of the Retirement Allowance payable to the Retiree shall be changed to the amount that would have been payable had the Retiree elected the Straight Life Retirement Allowance Form of Payment.
+
+Sec 8.2. Disposition of Surplus Benefits upon Death of Retiree and Beneficiary
+
+If under a Joint and One Hundred Percent Survivor allowance, a Joint and Seventy-Five Percent Survivor allowance, a Joint and Fifty Percent Survivor allowance or a Joint and Twenty-Five Percent Survivor allowance as provided for under Section 8.1, both a Retiree and Beneficiary die before they have received in Retirement Allowance payments an aggregate amount equal to the Retiree's Accumulated Mandatory Employee Contributions (and if the Retiree makes an election pursuant to Section 10.4(2), his or her Accumulated Voluntary Employee Contributions) at the time of retirement, the difference between the said Accumulated Mandatory Employee Contributions (and Accumulated Voluntary Employee Contributions, if applicable) and the aggregate amount of Retirement Allowances paid to the Re-
+
+tiree and Beneficiary, shall be paid in a single lump sum to such person or persons nominated by written designation of the Retiree duly executed and filed with the Board. If there is no such person or persons surviving the Retiree and the Beneficiary, any such difference shall be paid to the estate of the Retiree or the Beneficiary, whichever of them is the last to die.
