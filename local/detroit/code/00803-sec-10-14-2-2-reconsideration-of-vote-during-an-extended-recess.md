@@ -1,0 +1,3 @@
+# Sec. 10.14.2.2. Reconsideration of Vote during an Extended Recess.
+
+If a member chooses to reconsider the vote for an item without a waiver, from the last Formal Session before an extended recess, the member must file a notice of intention with the City Clerk according to Section 10.14.2, Motion of Reconsideration. A Special Session must be called to reconsider the vote, according to Part 11.0, Special Session. That Special Session, being a substitute for what would otherwise be a Formal Session the following week, shall take place no later than five business days following the last Formal Session prior to Council recess. If the Special Session does not occur, the reconsideration of the vote expires.
