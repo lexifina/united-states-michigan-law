@@ -1,0 +1,3 @@
+# Sec. 9.2.3.2. Committee Expansion.
+
+The Planning and Economic Development Standing Committee shall be comprised of three members except during the Budget review process period. During the Budget review period, while the annual Block Grant and Neighborhood Opportunity Fund hearings are under consideration, the Planning and Economic Development Standing Committee shall expand to include all nine City Council Members serving for the purpose of these Budget deliberations. The expanded Planning and Economic Development Committee may meet daily to hold these hearings. The Council President shall chair these meetings.
