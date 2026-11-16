@@ -1,0 +1,9 @@
+# Sec. 35-3-227. Deductions from payrolls.
+
+(a) Deductions shall be calculated by the appropriate division of the Human Resources Department and shall be presented to the Board. The Board shall certify to the City Council the amount of the deduction to be made from the retirement allowance of each member, and the Human Resources Department shall deduct from the salary or compensation of each duty-disability retiree, from the date of his or her enrollment in the Benefit Plan, the amount of contributions so determined. Every duty-disability retiree shall be deemed to consent and agree to the deduction made and provided for in this section and the receipt of his or her full retirement allowance, less such deduction, shall be a full and complete discharge of all claims and demand, whatsoever, during the period covered by such payment except as to the benefits provided by the Benefit Plan. The proper authority or officer responsible for making up the pension payroll shall certify to the City Treasurer the amounts to be deducted from the retirement allowance of each member and each of such amounts shall be deducted by the City Treasurer, and, when deducted, shall be paid into the funds of the Benefit Plan.
+
+(b) Each member authorizes the City to report to applicable tax authorities the value of coverage offered under the Benefit Plan for any other non-dependent, which is includable as income under the United States Internal Revenue Code, being 26 USC 1 et seq., under this Code, or under other applicable tax law. In addition, each member authorizes the City to make appropriate tax withholding from the member’s salary or compensa-
+PERSONNEL
+
+tion for any other non-dependent in accordance with the United States Internal Revenue Code, being 26 USC 1 *et seq.*, with this Code, or with other applicable tax law.
+(Code 1964, § 16-14-8; Code 1984, § 13-10-8)
