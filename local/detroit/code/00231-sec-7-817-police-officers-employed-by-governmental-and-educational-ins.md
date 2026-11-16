@@ -1,0 +1,3 @@
+# Sec. 7-817. Police Officers Employed by Governmental and Educational Institutions.
+
+The Chief of Police may, upon the annual application of governmental or educational institution showing a sufficient necessity, appoint police officers at the charge and expense of the institution making the application, to do duty at any place designated by the chief. These police officers hold office at the pleasure of the Chief and are subject to the policies, rules, regulation, and discipline of the Department. They shall wear such dress and emblems as the Chief prescribes. They possess, as conservators of the peace, all powers and privileges and may perform all duties of police officers.
