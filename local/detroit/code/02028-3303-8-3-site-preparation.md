@@ -1,0 +1,12 @@
+# 3303.8.3 Site preparation.
+
+(a) After obtaining a wrecking permit from the Buildings, Safety Engineering, and Environmental Department, as well as the permission of the Department of Public Works and the Detroit Health Department Rodent Control Division, or any such other City departments that have jurisdiction over any public way, the holder of the wrecking permit shall proceed to erect all required protections and then shall notify the Buildings,
+Safety Engineering, and Environmental Department before proceeding with wrecking operations.
+
+(b) All roof structures, all signs and other exterior appurtenances shall be removed before wrecking operations are started.
+
+(c) The holder of the wrecking permit shall be responsible for compliance with this section, with the applicable provisions of this code, and with other laws covering this subject. The methods to be used in demolition, disassembling, dismantling or dismembering, and removal, shall not involve undue hazards to the public or unnecessary danger to the workers, and shall be in accordance with good practice. All persons who are actively engaged in wrecking operations on the job site shall wear personal protection equipment.
+
+(d) A cable, chain, clam bucket, crane, demolition ball, or other similar mechanical devices shall not be used to demolish, disassemble, dismantle or dismember, and remove, any building or structure, unless detailed plans and proposed procedures are submitted with the application for a wrecking permit and are approved by the Building Official.
+
+(e) Suitable provision shall be made for the disposal of solid waste, as defined in Section 42-1-1 of the 2019 Detroit City Code, which results from the wrecking operations. No part of the structure shall be overloaded by excessive storage of materials or debris, chutes, and scaffolds. Derricks and hoists shall be strong, substantial, and safe for the purpose for which they are intended. Materials, which when removed, would cause any excessive amount of dust shall be wetted down to prevent the creation of a nuisance. Open fires or other sources of flame, except necessary cutting torches, shall neither be permitted on the inside of the building or structure, which is being demolished, disassembled, dismantled or dismembered, and removed, nor in close proximity to flammable materials outside of the building or structure, and every precaution shall be taken to prevent the possibility of fire.
