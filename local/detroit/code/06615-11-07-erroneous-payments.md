@@ -1,0 +1,3 @@
+# § 11.07. Erroneous Payments.
+
+If the Trustee makes any payment that, according to the terms of the Trust, should not have been made, the Trustee shall recover that incorrect payment, by whatever means necessary, whether or not it was made due to the error of the Trustee, from the person/entity to whom it was made or from any other appropriate party. At the discretion of the Chief Financial Officer, the Trustee shall be responsible for any and all fees, costs and expenses attendant to the recovery of an amount, including principal and interest, distributed due to the negligence, error or misconduct of the Trustee.
