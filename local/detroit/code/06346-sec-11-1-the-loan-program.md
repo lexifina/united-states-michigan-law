@@ -1,0 +1,3 @@
+# Sec. 11.1. The Loan Program
+
+A loan program shall be available to Members who have amounts credited to a Voluntary Employee Contributions Account under Component I of the Retirement System. The Board is authorized to adopt rules and regulations, from time to time, to govern the administration and the operation of the loan program. Copies of the rules shall be made available to eligible Members in the offices of the Retirement System. Any loans granted or renewed under the Retirement System shall be made and administered pursuant to and in compliance with Section 72(p) of the Internal Revenue Code and regulations thereunder.
