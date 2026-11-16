@@ -1,0 +1,22 @@
+# Sec. 2-5-1. Statement of purpose.
+
+The disclosure requirements and standards of conduct apply to public servants including the Mayor, City Council Members, the City Clerk, elected members of the Board of Police Commissioners, appointive officers, appointees, employees, and contractors as defined in Section 2-5-3 of this Code. The purpose of applying and enforcing these requirements and standards is to ensure that governmental decisions are made in the public's best interest by prohibiting public servants from participating in matters that affect their personal or financial interests.
+
+(Code 1984, § 2-6-1; Ord. No. 22-00, § 1(2-6-1), eff. 8-11-2000; Ord. No. 18-12, § 1(2-6-1), eff. 8-31-2012)
+
+*Commentary—This article is adopted in compliance with the provisions of Section 2-106.1 of the Charter, entitled "Ethical Standards of Conduct," that the City Council may enact an ordinance necessary to effectuate the operation of Sections 2-106.1 through 2.106.14 of the Charter. Furthermore, a review of the best practices of the federal, state and municipal governments reveal that most jurisdictions have enacted codes governing the standards of conduct for elected and appointed public officials as well as employees.*
+
+The integrity of City government and public trust and confidence in elective officers and employees require that public servants be independent, impartial and responsible to the People; that government decisions and policy be made within the proper channels of the governmental system; and that public servants be prohibited from participating in matters that affect their personal or financial interests. The purpose of this article is to establish guidelines for ethical standards of conduct for all City government officials and employees by defining those acts or actions that are incompatible with the best
+
+†Charter reference—Ethical Standards of Conduct, § 2-106.1 et seq.
+
+*Charter reference—Advisory commissions, § 7-103.*
+
+*Cross references—Board of Ethics, § 2-5-101 et seq.; Board of Appeals for Construction, § 8-1-1 et seq.; Board of Examiners for Wrecking Contractors, § 8-2-12; Board of Electrical Examiners, § 8-3-3; Building Authority, § 12-1-1 et seq.; Community Advisory Councils, § 12-2-1 et seq.; Corridor Improvement Authority, § 12-3-1 et seq.; Downtown Development Authority, § 12-4-1 et seq.; Economic Development Corporation, § 12-5-1 et seq.; Empowerment Zone Development Corporation, § 12-6-1 et seq.; Housing Commission, § 12-7-1 et seq.; Election Commission, § 13-2-1; Fire Code Board of Appeals, § 18-1-22; Fire Cost Recovery Review Committee, § 18-3-7; Historic Designation Advisory Board, § 21-2-21 et seq.; Historic District Commission, § 21-2-51 et seq.; Human Rights Commission, § 23-2-1 et seq.; Police Cost Recovery Review Committee, § 26-2-77; Youth Board, § 29-2-1 et seq.; Civil Service Commission, Ch. 35; governing board for hospitalization, medical, dental and optical care plan for employees and death benefits plan for employees and duty disability retirees, § 35-3-131 et seq.; Income Tax Board of Review, § 44-2-51 et seq.; Board of Assessors, § 44-4-3; Property Tax Board of Review, § 44-4-5; Towing Rate Commission, § 46-2-81; Board of Water Commissioners, Ch. 48; City Planning Commission, § 50-2-11 et seq.; Board of Zoning Appeals, § 50-2-61 et seq.*
+$\S 2-5-1$
+
+DETROIT CODE
+
+interests of the City and by mandating disclosure by public servants of private financial or other interests in matters affecting the City.
+
+Although the article addresses the subject matters set forth in Sections 2-206.1 through 2-106.14 of the Charter, it cannot by its terms and provisions specifically address every conceivable circumstance, situation or question that may raise an ethical consideration in the course of City government. Of course, every situation or issue arising under the article must be evaluated based on its individual merits. However, the article is intended to declare integrity in governmental decision making, operations and processes as a fundamental value and policy of City government to which all public servants in City government should strive to adhere at all times. To underscore the paramount importance of this policy, the article should be liberally construed so as to fully protect the public interest, and to effectuate the provisions of Sections 2-106.1 through 2.106.14 of the Charter that the article shall prohibit actions by elective officers, appointive officers, appointees, employees, or contractors.
