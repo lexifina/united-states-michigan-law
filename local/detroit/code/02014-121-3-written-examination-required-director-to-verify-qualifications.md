@@ -1,0 +1,5 @@
+# 121.3 Written examination required; Director to verify qualifications.
+
+(a) The Buildings, Safety Engineering, and Environmental Department shall provide a written examination to the applicant. The written examination shall be conducted once each month in accordance with the examination schedule that is posted at the Department for the current calendar year. A completed application to take the examination, along with the required fee, shall be received at the Department no later than 14 days before the examination. The results of the written examination shall be forwarded to the Director.
+
+(b) The Director shall verify the qualifications of the applicant, including training, experience, equipment and passage of the written examination, to determine their fitness to engage in the erection, installation, re-facing, removal, or re-hanging of signs in the City. Where the qualifications are verified, the Director shall forward the findings to the Buildings, Safety Engineering, and Environmental Department Licenses and Permits Division to permit the applicant to obtain issuance of his or her license.
