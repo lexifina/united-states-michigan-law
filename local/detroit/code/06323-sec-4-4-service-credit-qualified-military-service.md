@@ -1,0 +1,3 @@
+# Sec. 4.4. Service Credit; Qualified Military Service
+
+Notwithstanding any provision of this Combined Plan Document to the contrary, contributions, benefits, and service credit with respect to qualified military service under Component I, shall be provided in accordance with Code Section 414(u). Notwithstanding anything to the contrary herein, if a Member dies while performing qualified military service (as defined in Code Section 414(u)), to the extent required by Code Section 401(a)(37), the survivors of the Member are entitled to any additional benefits (if any, and other than benefit accruals relating to the period of qualified military service) provided under the Retirement System as if the Member had resumed and then terminated employment on account of death.
