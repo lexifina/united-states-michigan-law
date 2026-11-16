@@ -1,0 +1,7 @@
+# Sec. 7-403. Recycling.
+
+The Department of Public Works shall prepare, implement and update as necessary a comprehensive City-wide Recycling Plan ("Plan") for the City of Detroit that provides for the capture of the City's waste stream prior to disposal. The Plan shall be submitted to City Council for approval before implementation. City Council shall enact any ordinances necessary to achieve the objectives of the Plan and this section.
+
+The Plan shall provide for and encourage materials recovery, composting and other methods of recycling. In determining any recycling methods for inclusion in the Plan, the Department shall consider all relevant factors, including cost. The recycling methods contained in the Plan shall be regularly assessed and evaluated for the purpose of continued inclusion in the Plan, and the Plan shall be periodically updated to reflect the growth and change in recycling methods. All Plan revisions must be approved by City Council prior to implementation. The Department shall annually provide a comprehensive written update to City Council on the Plan’s activities, programs, accomplishments and challenges, the Department’s effectiveness in meeting the objectives of the Plan and any ordinances or resources required to effectuate the Plan.
+
+Any recycling efforts or programs of the Department existing at the time of the adoption of this Charter may be incorporated into the Plan.
