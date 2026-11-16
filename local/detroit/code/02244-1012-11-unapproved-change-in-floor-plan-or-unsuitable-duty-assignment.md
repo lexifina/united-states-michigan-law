@@ -1,0 +1,3 @@
+# 1012.11 Unapproved change in floor plan or unsuitable duty assignment.
+
+Where the floor plan of the building or structure that houses boilers, steam prime movers and their accessories, auxiliaries and regulating equipment is changed without the approval of the Buildings, Safety Engineering, and Environmental Department, or the assigned duties of the required licensed operating personnel are inconsistent with Section 1012 of this code, a violation may be issued and correction of the offending conditions shall be made in a manner acceptable to the Buildings, Safety Engineering, and Environmental Department.
