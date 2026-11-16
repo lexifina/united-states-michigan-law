@@ -1,0 +1,5 @@
+# Sec. 44-4-4. Sworn statement as to personal property owned.
+
+Any person owning taxable personal property may file a sworn statement as required by law at any time prior to February 20th each year. Such statement shall list all the personal property of such person, whether owned by such person or held for the use of another, on December 31st immediately preceding, provided, that inventories of goods, wares, materials, merchandise and supplies such as are commonly used in trade or commerce or manufacture, upon the filing by the owner thereof a sworn statement with the Board of Assessors showing the total of such inventories for each of the 12 months preceding such December 31st, shall be assessed on the basis of the average monthly period, provided further, that the average monthly inventory shall be computed on the basis of the number of months during which such inventories of goods, wares, merchandise, and supplies had a taxable situs in the assessing district. (Code 1964, § 21-7-3; Code 1984, § 18-9-4)
+
+State law reference—Statements, MCL 211.19 et seq.
