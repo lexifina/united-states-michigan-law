@@ -1,0 +1,3 @@
+# Sec 11.5. Loan Balance
+
+A Member’s outstanding loan balance shall be considered a directed investment by the Member and interest payments shall be credited to the Member’s Voluntary Employee Contribution Account (provided that the interest credited to the Member’s Voluntary Employee Contribution Account shall be reduced appropriately to cover the administrative costs of the loan program and avoid negatively affecting the City’s costs or the Retirement System’s investment returns), and shall not be part of the Retirement System’s net investment income or part of the Member’s Voluntary Employee Contribution Account balance for the purpose of allocation of net investment income under the Retirement System.
