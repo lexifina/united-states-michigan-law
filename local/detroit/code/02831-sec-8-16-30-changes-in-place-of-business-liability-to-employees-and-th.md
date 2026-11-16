@@ -1,0 +1,4 @@
+# Sec. 8-16-30. Changes in place of business, liability to employees, and the like to be reported to, and approved by, Buildings, Safety Engineering, and Environmental Department.
+
+If the place of business of a licensee under this article is changed or there shall be a change in status with respect to the licensee's liability to employees or there shall be any other change in the business of the licensee which affects such licensee's duties or obligations under this article, such facts shall be at once reported by the licensee to the Buildings, Safety Engineering, and Environmental Department Business License Center and, until the change so made is approved by the Buildings, Safety Engineering, and Environmental Department Business License Center, the license shall be inoperative.
+(Code 1964, § 67A-1-6; Code 1984, § 60-2-6)
