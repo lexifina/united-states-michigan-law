@@ -1,0 +1,3 @@
+# Sec. 32-1-19. Entrances and exits.
+
+Unless otherwise permitted by the Buildings, Safety Engineering, and Environmental Department Business License Center, each commercial parking lot shall have one common entrance and one common exit, which may or may not be combined, and the licensee shall keep such entrance and exit properly attended at all times during the period the lot is in operation, provided, that suitable and adequate entrances and exits be made available to permit maneuvering of cars into alleys adjoining the lot and to permit the moving of cars across an adjoining alley to a lot operated under the same ownership. (Code 1964, § 41-2-26; Code 1984, § 39-2-48)
