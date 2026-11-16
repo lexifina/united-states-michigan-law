@@ -1,0 +1,3 @@
+# (c) No assessment required.
+
+Where any employer or a taxpayer files a return showing the amount of tax or withholding due the City but fails to pay the amount to the City Treasurer, the Administrator is not required to issue a proposed assessment or a final assessment. The Administrator shall issue a ten-day demand for payment and, where no payment or satisfactory evidence of payment is made within the ten days, the Administrator may recover the tax with interest and penalties thereon in the name of the City in any court of competent jurisdiction as other debts are recoverable, or prosecute for violation of this article under Section 44-2-7 of this Code, or both.
