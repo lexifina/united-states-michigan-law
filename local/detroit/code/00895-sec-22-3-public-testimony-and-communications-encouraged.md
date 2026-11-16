@@ -1,0 +1,3 @@
+# Sec. 22.3. Public Testimony and Communications Encouraged.
+
+The policy of the City Council is to encourage and permit public testimony before the Council takes legislative action. Members of the public are encouraged to write to the City Council concerning municipal issues, all City Council meetings. During the Public Comments section of the meeting, each person shall be given 2 minutes to speak, unless otherwise determined by the chair. Yielding of time to another speaker shall not be permitted at any City Council meeting. Persons in the audience shall not vocally express support or opposition to statements by City Council Members or by persons testifying.
