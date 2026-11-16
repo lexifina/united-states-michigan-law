@@ -1,0 +1,5 @@
+# Sec. 45-3-21. Approval of uniform video service local franchise to AT&T Michigan.
+
+(a) Pursuant to the requirements set forth in the Uniform Video Services Local Franchise Act, being MCL 484.3301 et seq., and in compliance with Section 45-1-2 of this Code, the City hereby grants a uniform video service local franchise to Michigan Bell Telephone Company, a Michigan corporation, doing business as AT&T of Michigan, under the specific terms set forth in the Uniform Video Service Local Franchise Agreement, which was filed with the Office of the City Clerk on March 22, 2007 and includes the following:
+
+(1) Video service area footprint. As stated in Attachment I of the Franchise Agreement, AT&T of Michigan is an incumbent provider whose last cable franchise entered into before the effective day the Uniform Video Services Local Franchise Act, being MCL 484.3301 et seq., which was January 1, 2007. As provided for in Section 9.5-3-4 of the 1984 Detroit City Code, the last cable franchise between the City of Detroit and AT&T of Michigan was "granted for the entire area of the City as it exists and as its borders may from time to time be changed."
