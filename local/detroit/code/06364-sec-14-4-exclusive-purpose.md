@@ -1,0 +1,3 @@
+# Sec. 14.4. Exclusive Purpose
+
+All money and other assets of the Retirement System shall be held by the Trustees and invested for the sole purpose of paying benefits to Members and Beneficiaries and shall be used for no other purpose other than payment of the reasonable expenses of maintaining the Retirement System. In exercising its discretionary authority with respect to the management of the money and other assets of the Retirement System, the Trustees shall exercise the care, skill, prudence and diligence under the circumstances then prevailing, that a person acting in a like capacity and familiar with such matters, would use in the conduct of an enterprise of like character with like aims.
