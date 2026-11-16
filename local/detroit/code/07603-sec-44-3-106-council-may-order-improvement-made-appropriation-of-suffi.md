@@ -1,0 +1,3 @@
+# Sec. 44-3-106. Council may order improvement made; appropriation of sufficient funds for City’s portion of expenses.
+
+The City Council may order, in its discretion and by resolution, the improvement made by the City department, board or commission in charge of such local improvement, in accordance with the provisions of the Charter and this Code. If the improvement is so ordered, the Council shall appropriate sufficient funds to defray the City’s portion of the improvement and the assessable cost of the improvement shall be paid by the City Treasurer out of funds collected in advance through the
