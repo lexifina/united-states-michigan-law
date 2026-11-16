@@ -1,0 +1,7 @@
+# Sec. 50-4-131. Permitted dimensional variances.
+
+The Board of Zoning Appeals shall be authorized to hear dimensional variance requests for matters that are beyond the scope of Buildings, Safety Engineering, and Environmental Department’s ten percent administrative adjustments (see Section 50-2-21(9) of this Code). Said dimensional variances may be granted in the following seven instances based on the approval criteria of Section 50-4-121 of this Code, except as may be limited or restricted by other provisions of this chapter:
+
+(1) *Location or amount of off-street parking.* For a variance from the required location of off-street parking facilities or the amount of off-street parking facilities required, or both, where, after investigation by the Board, it is found that such modification is necessary to secure an appropriate development of a specific parcel of land, provided, that any such modification will not be inconsistent with other requirements and general purpose of this chapter; or
+
+(2) *Loading spaces.* For a variance of the loading space provisions of Article XIV, Division 1, Subdivision D, of this chapter where, after investigation by the Board, it is ascertained that the volume of vehicular service will not require complete compliance with said provisions, or that variance will not cause undue interference with the public use of the streets or alleys or imperil public safety, and where the requested variance will not be inconsistent with the spirit and purpose of this chapter; or
