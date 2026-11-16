@@ -1,0 +1,3 @@
+# Sec. F-4. Amount of Loan
+
+A Member who has satisfied applicable rules and procedures may borrow from his or her annuity savings account an amount, which does not exceed fifty percent (50%) of the Member’s vested accumulated balance in such account, or ten thousand dollars ($10,000.00) reduced by the excess, if any, of: (1) the highest outstanding balance of loans from the Retirement System (both Component I and Component II) during the one year period ending on the day before the date on which the loan is made, or (2) the outstanding balance of loans from the Retirement System (both Component I and Component II) on the date on which the loan is made, whichever is less. The minimum loan amount shall be one thousand dollars ($1,000.00).
