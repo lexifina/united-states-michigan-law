@@ -1,0 +1,5 @@
+# Sec. 34-3-25. Bond required.
+
+Before a license required by this division shall be issued, the applicant shall execute and deliver to the Buildings, Safety Engineering, and Environmental Department Business License Center a good and sufficient bond in the sum of $1,000.00, with good and sufficient sureties, to be approved by the Corporation Counsel as to form, which bond shall be conditioned to indemnify or reimburse any purchaser of goods, wares or merchandise in a sum equal to at least the amount of any payment such purchaser may have been induced to make through misrepresentation as to the kind, quality or value of such goods, wares or merchandise whether such misrepresentations were made by the owners or by their servants, agents or employees, either at the time of making the sale or through any advertisement of any character whatsoever, printed or circulated with reference to such stock of goods, wares and merchandise or any part thereof, and which bonds shall be further conditioned for the faithful performance of all the terms and conditions and provisions of this article.
+
+(Code 1964, § 43-2-6; Code 1984, § 41-3-16)
