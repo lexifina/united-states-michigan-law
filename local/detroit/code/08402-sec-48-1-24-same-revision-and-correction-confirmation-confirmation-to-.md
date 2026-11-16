@@ -1,0 +1,3 @@
+# Sec. 48-1-24. Same—Revision and correction; confirmation; confirmation to constitute lien on real property.
+
+At the expiration of the 12 days, the Board of Assessors shall, after any necessary revision and correction of the assessment roll provided for in this division, sign and report the roll to the City Council. The City Council may confirm the same or, if it shall deem necessary, may refer the same back to the Board of Assessors for further revision or correction. When the roll shall conform to this article, the City Council shall confirm the roll by adoption of a resolution. After such confirmation, the assessment shall constitute a lien until paid upon the lots or parcels of real property listed in the assessment roll. (Code 1964, § 65-2-4; Code 1984, § 56-2-22)
