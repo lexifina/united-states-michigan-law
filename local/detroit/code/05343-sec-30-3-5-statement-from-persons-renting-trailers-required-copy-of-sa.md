@@ -1,0 +1,8 @@
+# Sec. 30-3-5. Statement from persons renting trailers—Required; copy of same to be placed on trailer.
+
+(a) Before any person or entity licensed under this article as a trailer owner shall furnish or rent a trailer to another, such person shall obtain from the person renting such trailer a signed statement, which shall state the name and address of the person owning the articles or goods to be moved in such trailer, the date of the removal, and the address of the place from which and to which the removal is to be made. It shall be the duty of the person licensed under this article to ensure that all of the above required information is placed on such statement, and that the signature and address of the person making such statement is placed on such statement before the trailer is given to the person renting same. It shall be the further duty of the person licensed under this article to place upon such statement the City license number of the trailer that is rented, the name and address of the owner of the propelling vehicle as it appears on the certificate of registration, the name and address
+of the operator as it appears on the operator's license, and the Michigan license plate number of the vehicle to which such trailer its attached.
+
+(b) No trailer shall be allowed to leave the premises or lot of the trailer owner until the trailer owner has obtained a fully completed statement, as provided for in Subsection (a) of this section, and a copy thereof has been placed in the receptacle on the trailer, as provided for in Section 30-3-7 of this Code.
+
+(Code 1964, § 62-3-12; Code 1984, § 34-4-4)
