@@ -1,0 +1,3 @@
+# Sec. 50-14-154. Alternative parking plan review and approval procedure and criteria.
+
+Alternative parking plans shall require review and approval in accordance with the conditional use procedures of Article III, Division 7, of this chapter, provided, that no conditional use hearing shall be held at the Buildings, Safety Engineering, and Environmental Department for an alternative parking plan where the building or use in question requires a variance or some other action, that is unrelated to parking, and is under the jurisdiction of the Board of Zoning Appeals. In order to approve an alternative parking plan, a decision-making body must determine that the
