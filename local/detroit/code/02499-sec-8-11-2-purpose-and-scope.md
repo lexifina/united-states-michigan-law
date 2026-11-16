@@ -1,0 +1,5 @@
+# Sec. 8-11-2. Purpose and scope.
+
+In order to provide for the safety of life, limb and property, this article covers the design, construction, installation, registration, alteration, inspection, testing, maintenance, operation, and repairing of temporary hoists, installed in or outside of a building or structure under construction, alteration or demolition, for carrying workers or other authorized persons associated with the work being done, but does not govern the temporary use of permanent elevators in buildings under construction, which is covered by Chapter 8, Article IX, of the 2019 Detroit City Code, *Detroit Elevator Code*. Where, owing to special conditions, a literal enforcement of the provisions of this article will result in unnecessary hardship or involve practical difficulties, the Board of Appeals shall have the authority, upon appeal in specific cases, to authorize a variance, or to modify the requirements of this article so that the results will not be contrary to the public interest and so that the intent of this article shall be observed, public safety secured, and substantial justice done.
+
+---
