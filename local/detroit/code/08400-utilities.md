@@ -1,0 +1,3 @@
+# UTILITIES
+
+mains or aqueducts, specifying in such resolution the particular location or district upon or within which it is proposed to make such public improvement. Such resolution shall specify the fund against which the improvement shall be charged and shall provide for a ratable assessment for the cost of such improvement upon all lots or real property fronting upon such improvement at a rate which shall be based on reasonably current costs per lineal foot for laying water mains. Such costs shall be adjusted annually and published by the Board of Water Commissioners at the beginning of each calendar year. (Code 1964, § 65-2-2; Code 1984, § 56-2-20)
