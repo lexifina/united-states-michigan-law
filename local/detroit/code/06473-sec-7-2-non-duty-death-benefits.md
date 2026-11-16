@@ -1,0 +1,3 @@
+# Sec 7.2. Non-Duty Death Benefits
+
+The surviving Spouse of any Member who dies while in the employ of the City (other than in the performance of duty) after the date such Member has earned ten or more years of Vesting Service, shall receive a Retirement Allowance computed in the same manner in all respects as if said Member had (i) retired effective on the day preceding the Member’s death, notwithstanding that the Member had not attained Normal Retirement Age, (ii) elected a Joint and One Hundred Percent Survivor Allowance as described in Section 8.1, and (iii) nominated the surviving Spouse as Beneficiary.
