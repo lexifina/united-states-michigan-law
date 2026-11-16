@@ -1,0 +1,24 @@
+# Sec 1.26. Investment Committee; Special Reporting Obligation
+
+(1) Beginning in calendar year 2015, pursuant to Section 6 of the State Contribution Agreement, the Investment Committee shall provide compliance reports to the State Treasurer on a semi-annual basis and at such other times as the State Treasurer reasonably may request (each, a "Compliance Report") that certifies that the Investment Committee is not aware of any defaults under the State Contribution Agreement, or, if the Investment Committee is aware of a default under the State Contribution Agreement, specifically identifying the facts of such default.
+
+(2) In the event the Retirement System receives a written notice from the State Treasurer declaring and specifically identifying the facts of an alleged default under the State Contribution Agreement ("Default Notice"), and such default is cured as provided in the State Contribution Agreement, the Investment Committee must provide to the State Treasurer a written certification that (i) the default has been cured, and (ii) no material damages have been caused by the default that have not otherwise been remedied (the "Cure Certification").
+
+(3) Beginning in calendar year 2015, the Investment Committee shall provide to the City not later than December 31 of each year evidence reasonably necessary to show that the internal controls governing the investment of Retirement System assets are in compliance with the applicable provisions of the Plan of Adjustment.
+
+(4) Beginning in calendar year 2015 and for each calendar year thereafter, as of a date which is not later than December 31 of each such calendar year the Investment Committee shall provide to the Foundation the following information:
+
+(a) a copy of the audited annual financial statement and the corresponding management letter for the Retirement System for the Fiscal Year ending June 30 of such calendar year, containing a non-qualified opinion of an independent external auditor to the Retirement System;
+
+(b) a certification from the Chair of the Investment Committee on behalf of the Investment Committee ("Pension Certificate") in a form reasonably acceptable to the Foundation that, as of the date of the annual report required to be provided by the City to the Foundation under the Omnibus Transaction Agreement by and among the City, The Detroit Institute of Arts and Foundation For Detroit's Future ("Annual Report"):
+
+(i) the City is current in its obligation to contribute to Component II of the Combined Plan determined in accordance with the Plan of Adjustment;
+
+(ii) the Investment Committee has been operated in accordance with the terms set forth in this Component I of the Combined Plan Document; and
+
+(iii) the City continues to maintain the pension governance terms reflected in this Component I of the Combined Plan as of the effective date of the Plan of Adjustment, without modification or amendment during the twenty (20) year period following the effective date of the Plan of Adjustment, except as required to comply with applicable federal law, including without limitation to maintain the tax qualified status of the Retirement System under the Internal Revenue Code, or to comply with the Plan of Adjustment;
+
+(c) a copy of (i) the Compliance Report covering the calendar year for which the Annual Report is made; (ii) any additional Compliance Reports provided during the calendar year for which the Annual Report is made as requested by the State Treasurer; (iii) either the certificate of compliance or the Default Notice, within the meaning of Section 6 of the State Contribution Agreement, as applicable, that was provided to the Investment Committee by the State Treasurer; and (iv) in the event that the State Treasurer issued a Default Notice, the Cure Certification, within the meaning of Section 6 of the State Contribution Agreement, provided by the Investment Committee. Notwithstanding anything in this paragraph (c) to the contrary, if the parties to the State Contribution Agreement agree to revise the requirements of Section 6 of the State Contribution Agreement or the information required in the Compliance Report, in order to meet the obligations of this paragraph (c), the Investment Committee shall be required only to provide documentation to the Foundation that meets such revised requirements; and
+(d) any additional information that may be reasonably requested by the Foundation from time to time.
+
+(e) beginning in calendar year 2016, before May 15th of each calendar year, the Investment Committee shall provide to the Chief Financial Officer of the City confirmation that, as of the date of the City’s report to the Foundation, there has been no impairment or modification of the information contained in the most recent Pension Certificate since the date of such Pension Certificate.
