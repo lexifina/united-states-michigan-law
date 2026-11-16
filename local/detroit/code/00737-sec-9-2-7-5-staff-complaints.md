@@ -1,0 +1,3 @@
+# Sec. 9.2.7.5. Staff Complaints.
+
+In the event that Council staff, the Director of a Division, or Division staff has a complaint against a Council Member, a Division Director, or other staff member, the person shall try to resolve the issue with their immediate supervisor. If unable to resolve the issue, the person shall submit a written request, addressed to the Chair of the Personnel Committee, requesting a meeting of the Personnel Committee to discuss the complaint. This meeting may be held either in an open forum or in a closed session in accordance with the Open Meetings Act, MCL §15.268(a).
