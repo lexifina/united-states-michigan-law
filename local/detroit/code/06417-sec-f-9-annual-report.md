@@ -1,0 +1,3 @@
+# Sec. F-9. Annual Report
+
+The Retirement System shall include, in its annual report to all Members, an accounting of the Loan Program established by this Article F, which contains the number and amount of loans made under this Component II, the costs of administering the Loan Program under Component II, the amount of payments made including interest received by Component II of the Retirement System, the amount of loans outstanding, including any defaults or delinquencies, and an evaluation as to whether the interest charged in that Fiscal Year covered the costs of administering the Loan Program maintained under this Component II.
