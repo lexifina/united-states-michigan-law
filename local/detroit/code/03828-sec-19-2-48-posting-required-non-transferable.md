@@ -1,0 +1,5 @@
+# Sec. 19-2-48. Posting required; non-transferable.
+
+(a) Upon issuance by the Buildings, Safety Engineering, and Environmental Department Business License Center and after receipt by the applicant, a license that is issued under this article shall be posted at all times by the licensee inside the licensed premises in a conspicuous location near the entrance.
+
+(b) All licenses issued under this article are not transferable to another individual, partnership, corporation, or other legal entity.
