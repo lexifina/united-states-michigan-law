@@ -1,0 +1,7 @@
+# Sec. 50-14-153. Waiver of off-street parking requirements for uses or buildings minimally deficient.
+
+(a) *In general.* Where the Buildings, Safety Engineering, and Environmental Department determines that:
+
+(1) A building or use requires no variance or other action under the jurisdiction of the Board of Zoning Appeals, other than the parking deficiency; and
+
+(2) The building or use can provide at least 80 percent of the required off-street parking spaces; then, upon request of the petitioner and in conjunction with the Municipal Parking Department and the Department of Public Works Traffic Engineering Division, the department may grant a waiver of the off-street parking requirements, not exceeding ten parking spaces or 20 percent of the required off-street parking requirement, whichever is less. Such waiver shall not be granted unless, in the judgment of the Buildings, Safety Engineering, and Environmental Department, with the sign-off of the Municipal Parking Department and the Department of Public Works Traffic Engineering Division, the waiver of the parking requirement for the building or use involved is not injurious to the adjacent or surrounding areas by creating or increasing traffic congestion or by disrupting traffic circulation, provided, that, in those instances where a building or use is subject to site plan review, the Planning and Development Department has sole authority to consider such waiver.
