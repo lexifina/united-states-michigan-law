@@ -1,0 +1,4 @@
+# Sec. 1.3. Compliance With Plan of Adjustment
+
+The Retirement System is intended to comply with all relevant provisions (including Exhibits) of the Plan for the Adjustment of Debts of the City of Detroit, as approved by the United States Bankruptcy Court in *In re City of Detroit, Michigan, Case No. 13-53846* ("Plan of Adjustment"). Component I and Component II of the Combined Plan shall be interpreted and construed by the City, the Board of Trustees and the Retirement System to give full effect to the Plan of Adjustment. To the extent that a conflict arises between the Combined Plan
+Document and the Plan of Adjustment, the City, the Board of Trustees, the Investment Committee and the Retirement System are directed to interpret any inconsistency or ambiguity to give full effect to the Plan of Adjustment.
