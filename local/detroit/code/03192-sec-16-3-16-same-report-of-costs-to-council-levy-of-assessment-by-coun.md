@@ -1,0 +1,7 @@
+# Sec. 16-3-16. Same—Report of costs to Council; levy of assessment by Council; assessed property not liable for additional assessments for five years.
+
+When the work of such improvement is fully completed and performed, it shall be the duty of the General Services Department to report the completion thereof to the City Council and, at the same time, report the cost thereof. Upon receiving such report, it shall be the duty of the City Council to cause the sum so reported to be assessed upon the lots abutting upon the public highway within the City upon which such improvement has been made in proportion to the frontage of such lots, without regard to location of trees or shrubs thereof. The sum so assessed for the cost of such improvement shall be levied and collected by the same officers as are other special assessments. Property having once been assessed for such improvement shall not again be made liable for an additional or further assessment, provided, that if, after a period of five years or after the trees or shrubs have become established, such trees or shrubs should die as the result of cause beyond control, the General Services Department should not be held liable for replacement of such trees or shrubs and, where the location has been found to be detrimental or unsuitable for plant life, any such tree or shrub shall not be replaced.
+
+(Code 1964, § 64-1-16; Code 1984, § 57-2-16)
+
+---
