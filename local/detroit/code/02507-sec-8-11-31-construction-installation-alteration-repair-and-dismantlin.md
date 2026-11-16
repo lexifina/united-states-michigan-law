@@ -1,0 +1,5 @@
+# Sec. 8-11-31. Construction, installation, alteration, repair, and dismantling.
+
+(a) All mechanical equipment covered by this article, with the exception of the foundations, tower sections and guide rails that are permanently attached to the tower sections, shall be constructed or installed by an unlimited-elevator contractor who is licensed by the City under Section 8-9-55 of the 2019 Detroit City Code, except when construction or installation is made by, or under the direct supervision of, the manufacturer of the material hoist. All alterations to material hoists shall be made only by an unlimited-elevator contractor who is licensed by the City under Section 8-9-55 of the 2019 Detroit City Code.
+
+(b) The actual work of construction, installation, alteration, repair, servicing, adjusting, inspection, or dismantling of any material hoist covered by this article, shall be done by, or under the immediate supervision of, a person who is licensed by the City as an unlimited-elevator journeyperson under Section 8-9-75 of the 2019 Detroit City Code.
