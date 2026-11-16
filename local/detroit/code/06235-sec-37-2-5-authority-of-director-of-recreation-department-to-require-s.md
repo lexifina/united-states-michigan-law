@@ -1,0 +1,5 @@
+# Sec. 37-2-5. Authority of Director of Recreation Department to require sales slips, receipts, and signs.
+
+In order that business conducted on a public market may be facilitated, and disputes, mistakes, dishonesty and fraud eliminated so far as possible, the Director of the Recreation Department is authorized to require, through the administrative rules authorized by Section 37-1-3 of this Code, that sellers deliver to buyers approved sales slips, receipts, contracts covering any business transactions involving goods displayed for sale, offered for sale or sold on a public market, or covering goods offered by sellers on a public market for future delivery. The Director of the Recreation Department may also require, through the administrative rules authorized by Section 37-1-3 of this Code, that every person who sells on a public market display an approved sign in an approved space in connection with such person’s stall space or on such person’s vehicle, giving the name and address and other identification of the producer or dealer operating in the stall space.
+
+(Code 1964, § 33-1-11; Code 1984, § 31-1-11)
