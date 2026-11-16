@@ -1,0 +1,3 @@
+# Summary of Departmental Purposes:
+
+The primary purpose of the Demolition Department is the removal of blight through safe, strategic, and efficient demolition activities. This department will consolidate and maximize operational efficiencies for residential and commercial demolition activities in the City. The department shall identify and prioritize demolition projects, manage contractors, and monitor compliance with federal, state, and City regulations. The Demolition Department will be responsible for the administration of compliance data management, environmental, and field support activities as well as the coordination of activities with other City departments and agencies when necessary.
