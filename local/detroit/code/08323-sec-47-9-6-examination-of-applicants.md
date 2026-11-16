@@ -1,0 +1,3 @@
+# Sec. 47-9-6. Examination of applicants.
+
+Each applicant for a public driver's license shall be examined by a person designated by the Police Department, as to such applicant's knowledge of the provisions of this article and traffic regulations and, if the result of the examination is unsatisfactory, such applicant shall be denied a license. Where required by the Police Department, each applicant must demonstrate the skill and ability to safely handle the charter bus, inter-city bus, intra-city bus, sightseeing bus, commercial quadricycle, electric carriage, horse-drawn carriage, pedal-cab, or rickshaw by driving said vehicle through a crowded section of the City accompanied by an examining police officer designated by the Police Department.
