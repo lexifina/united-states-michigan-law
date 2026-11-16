@@ -1,0 +1,3 @@
+# 1.17.3.1.1.1 Electric Elevators: Five-Year Test, More Than One Elevator Operating Simultaneously on Standby Power Supply.
+
+Have the elevators placed on standby power supply operation and loaded with the rated load (125 percent rated load for passenger elevators and freight elevators that are permitted to carry passengers) and operate all of the elevators simultaneously while observing that they operate normally and will safely lower, stop, and hold. Use a tachometer to check the speed of each elevator when operating simultaneously in both directions. Verify that each elevator stops at or near the terminal landing and before the final terminal stopping device operated. The speed should not exceed 125 percent of the rated speed or the governor tripping speed.
