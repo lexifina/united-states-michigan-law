@@ -1,0 +1,3 @@
+# Sec. 11.2. Eligibility for Loan
+
+Subject to the rules and procedures established by the Board, loans may be made to eligible Members from such Member’s Voluntary Employee Contribution Account. An eligible Member is any Member who has participated in the Retirement System for twelve months or more. Former Members, Spouses and Beneficiaries are not eligible to receive any loans from the Retirement System. No Member shall have more than two outstanding loans from the Retirement System (Component I and/or Component II) at any time. A Member who has previously defaulted on a loan under either Component I or Component II shall not be eligible for a loan from the Retirement System.
