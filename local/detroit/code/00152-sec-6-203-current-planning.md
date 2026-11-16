@@ -1,0 +1,3 @@
+# Sec. 6-203. Current Planning.
+
+The Planning and Development Department shall have continuing liaison with all agencies of the Executive Branch. It may assign any relevant study to any agency. Any agency, with knowledge and consent of the Planning and Development Director, may undertake the study of any development matter within the scope of its duties. The Planning and Development Department shall receive all reports concerning development matters and other information which it requests. The Planning and Development Director shall, with the head of any agency involved, evaluate all reports and information received by the Planning and Development Department in light of the policies, programs and priorities of the Mayor, and the Master Plan.
