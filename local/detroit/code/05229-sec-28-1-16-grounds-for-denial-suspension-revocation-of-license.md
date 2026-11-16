@@ -1,0 +1,9 @@
+# Sec. 28-1-16. Grounds for denial, suspension, revocation of license.
+
+(a) Pursuant to Section 28-1-2 of this Code, the licensing department, whether the Buildings, Safety Engineering, and Environmental Department, the Health Department, or the Police Department may deny a new or renewal application, or suspend or revoke a license, for any of the following reasons:
+
+(1) Upon proof submitted to the Buildings, Safety Engineering, and Environmental Department Business License Center, the Health Department, or the Police Department of any of the following acts committed by an applicant or licensee or, where the applicant or licensee is a corporation or partnership, by the entity itself or by any of the persons in a position of control or management of the business, including, but not limited to, the officers, directors, controlling stockholders or managing employees or by a corporation or partnership of which the applicant or licensee was in a position of control or management or by any agent or employee of the applicant or licensee, who is in a position of management or control of the business to be licensed:
+
+a. The violation of any state statute or this Code relating, controlling, or in any way relating to the location, construction, maintenance, use, qualification for or operation of a business similar to or the same as that for which a license is being considered, or engaging in an illegal, unfair, dishonest, deceitful or fraudulent business practice, which evidences a willful and deliberate disregard for the health, safety or welfare either of the patrons, employees or persons residing or doing business nearby, or of competing businesses;
+
+b. Engaging in the same or similar business for which a license is required without first having obtained such license or, having
