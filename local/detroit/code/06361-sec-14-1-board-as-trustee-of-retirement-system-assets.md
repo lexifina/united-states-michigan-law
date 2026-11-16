@@ -1,0 +1,3 @@
+# Sec. 14.1. Board as Trustee of Retirement System Assets
+
+The Board of Trustees shall be the trustee of the funds held under the Retirement System, shall receive and accept all sums of money and other property paid or transferred to it by or at the direction of the City and, subject to the terms of Article 15, shall have the power to hold, invest, reinvest, manage, administer and distribute such money and other property subject to all terms, conditions, limitations, and restrictions imposed on the investment of assets of public employee retirement systems or plans by Act No. 314 of the Public Acts of 1965, being sections 38.1132 et seq. of the Michigan Compiled Laws, as amended.
