@@ -1,0 +1,3 @@
+# Sec. 44-2-11. Taxation of capital gains and capital losses.
+
+(a) Capital gains and capital losses other than gains and losses on securities issued by the United States government shall be included in income only to the extent of that portion of the gains or losses which occur after the effective date of this division, which was January 1, 1965. In determining the amount of gain or loss, the taxpayer may use net proceeds from the sale or exchange less fair market value as of the effective date of this article, which was January 1, 1965. The fair market value of property shall be determined by an appraisal or similar reliable evidence. The fair market value of a security shall be the last quoted price on the last business day prior to the
