@@ -1,0 +1,7 @@
+# Sec. 41-2-29. Posting required; non-transferable.
+
+(a) Upon issuance by the Buildings, Safety Engineering, and Environmental Department Business License Center and after receipt by the applicant, a license that is issued under this division shall be posted at all times by the licensee inside the licensed premises in a conspicuous location near the entrance.
+
+(b) All licenses issued under this division are not transferable to another individual, partnership, corporation, or other legal entity.
+
+*State law reference—Similar provisions, MCL 446.202.*
