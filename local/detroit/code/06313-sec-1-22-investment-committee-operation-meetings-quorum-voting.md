@@ -1,0 +1,8 @@
+# Sec. 1.22. Investment Committee; Operation; Meetings; Quorum; Voting
+
+The Investment Committee members shall select from among the independent members a chair and a vice chair. The Investment Committee members shall select from among themselves a secretary. The Investment Committee shall hold regular meetings, not less frequently than once every other month, and shall hold special meetings as necessary. The Investment Committee shall designate the time and place thereof in advance. The secretary or his or her designee shall be responsible for
+providing meeting notices to the other Investment Committee members. The Investment Committee shall adopt its own rules of procedure and shall keep a record of its proceedings. Notice and conduct of all Investment Committee meetings, both regular and special, shall be subject to the *Michigan Open Meetings Act, MCL 15.261 et seq.* All Investment Committee meeting shall be held within the City of Detroit.
+
+Five Investment Committee members shall constitute a quorum at any meeting, as long as at least three of the independent Investment Committee members are in attendance. Except as otherwise provided in the Governance Term Sheet, each Investment Committee member shall be entitled to one vote on each question before the Committee and at least four concurring votes shall be necessary for a decision by the Investment Committee.
+
+An Investment Committee member may have his or her voting privileges temporarily suspended by a 70% or higher vote of the other members if the member is indicted or sued by a state or federal government for an alleged violation of the law that relates to his or her service on the Investment Committee, or for other alleged financial crimes, including fraud.
