@@ -1,0 +1,5 @@
+# Sec 1.16. Board of Trustees; Medical Director
+
+(1) The Board shall appoint a Medical Director who is directly responsible to and shall hold office at the pleasure of the Board. The Medical Director shall be a physician who has not at any time been regularly or permanently employed by any department, board, or commission of the City, county, or state, has not held an elective, appointive, or salaried office in any city, county, or state government at any time, and is not eligible to participate in a retirement system maintained by the City. However, service as an intern in any city, county, or state hospital or sanitarium and service in any state military body shall not disqualify a physician for appointment as Medical Director.
+
+(2) The Medical Director shall arrange for and pass upon all medical examinations required under the provisions of the Combined Plan, and shall report in writing to the Board of Trustees his or her conclusions and recommendations on medical matters referred to it.
