@@ -1,0 +1,9 @@
+# 82.56. Expiration and renewal of Certificate of Registration.
+
+(a) Prior to the expiration of a current Certificate of Registration for a Master Electrician, a registrant shall submit an application for renewal and pay a non-refundable fee for renewal of the certificate. Submission of an application for renewal and payment of the registration fee before the expiration date of the Certificate of Registration for a Master Electrician shall allow for the continued operation as a master electrician until such time that the Certificate of Registration renewal application is denied, or the Certificate of Registration is deemed void.
+
+(b) Commensurate with the expiration date of their license that is issued by the Michigan Department of Licensing and Regulatory Affairs under Section 3 of the Michigan Electrical Administrative Act, being MCL 338.883, or by a Michigan municipality which regulates Master Electrician Licenses, each Certificate of Registration for a Master Electrician shall expire annually on December 31st.
+
+(c) Commensurate with the renewal of their license that is issued by the Michigan Department of Licensing and Regulatory Affairs under Section 3 of the Michigan Electrical Administrative Act, being MCL 338.883, or by a Michigan municipality which regulates Master Electrician Licenses, each Certificate of Registration for a Master Electrician shall be renewed, each year, no later than March 1st.
+
+(d) Commensurate with Section 3 of the Michigan Electrical Administrative Act, being MCL 338.883, where a license that was issued by the Michigan Department of Licensing and Regulatory Affairs, or by a Michigan municipality which regulates Master Electrician Licenses, is not renewed by March 1st and, therefore, is deemed void, the Certificate of Registration for a Master Electrician shall not be renewed until the license is reinstated.
