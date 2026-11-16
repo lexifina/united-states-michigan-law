@@ -1,0 +1,3 @@
+# Sec. 50-8-11. Description.
+
+The R1 Single-Family Residential District is designed to protect and preserve quiet, low-density residential areas now primarily developed and those areas which will be developed with single-family detached dwellings and characterized by a high ratio of home ownership. The regulations for this district are designed to stabilize and protect the essential characteristics of the district and to promote and encourage a suitable environment for activities associated with family life. To these ends, development is limited to a relatively low concentration and uses permitted
