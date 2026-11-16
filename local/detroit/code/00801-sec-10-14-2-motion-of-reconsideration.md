@@ -1,0 +1,3 @@
+# Sec. 10.14.2. Motion of Reconsideration.
+
+Any Council Member may move that a vote be reconsidered. The vote on any main motion, whether carried or lost, can be reconsidered at the same meeting except when an action was taken, as a result of the vote, which cannot be undone. If the meeting has already adjourned, the member wishing to reconsider shall adhere to the following procedure: Prior to 4:00 p.m. of the fourth business day after the vote was taken, the member wishing to reconsider shall file a notice of intention with the City Clerk. A motion to reconsider a vote on any question shall not be in order after one Formal Session has intervened between the vote and the motion for reconsideration.
