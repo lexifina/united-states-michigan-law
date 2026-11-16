@@ -1,0 +1,5 @@
+# Sec. 48-2-46. Award of contracts; payments to contractors.
+
+Upon the approval and confirmation of assessment rolls for the respective districts, the Board of Water Commissioners shall enter into contracts with the lowest responsible bidders for the improvement subject to confirmation and approval by the City Council. Payment shall be made to the contractors for the assessed portion of the contract only from special assessments levied for such purpose, or from payments made into the City Treasury in behalf of the benefited district to provide for the cost of the improvement, or from the proceeds of the sale of special assessment bonds, or from the sale of revenue bonds, or from sewage rates. The payment for the City’s portion shall be paid from an account within the sewage fund to be designated "Lateral Sewer, City’s Portion." Partial or periodic payments during the course of construction shall not be authorized unless special assessments have been collected or payments made to the City Treasurer, or special assessment bonds sold and delivered.
+
+(Code 1964, § 56-2-14; Code 1984, § 56-3-42)
