@@ -1,0 +1,3 @@
+# Sec. 9.1. Funding Objective of the Retirement System
+
+The funding objective of Component I of the Retirement System is to establish and receive Employer and Member contributions during each Plan Year that are sufficient to fully cover the actuarial cost of benefits anticipated to be paid on account of Credited Service rendered by Members during the Plan Year (the normal cost requirements of the Retirement System), and to amortize the unfunded actuarial costs of benefits likely to be paid on account of Credited Service rendered on or after July 1, 2014 and before the first day of the Plan Year (the unfunded actuarial accrued liability of Component I of the Retirement System).
