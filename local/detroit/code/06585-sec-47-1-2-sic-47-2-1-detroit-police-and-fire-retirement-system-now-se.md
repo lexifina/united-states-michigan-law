@@ -1,0 +1,3 @@
+# Sec. 47-1-2 [sic: 47-2-1]. Detroit Police and Fire Retirement System. [now Sec. 39-2-1 of 2019 Detroit City Code]
+
+Notwithstanding any collective bargaining agreement or other documents governing terms of employment to the contrary, effective as of July 1, 2014, the Detroit Police and Fire Retirement System shall hereinafter be memorialized in a separate written document entitled "Combined Plan for the Police and Fire Retirement System of the City of Detroit, Michigan," which shall comprise the exclusive terms of the Detroit Police and Fire Retirement System and be kept in the Office of the City Clerk for the City of Detroit.
