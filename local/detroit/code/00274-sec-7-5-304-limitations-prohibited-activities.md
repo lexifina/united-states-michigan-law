@@ -1,0 +1,3 @@
+# Sec. 7.5-304. Limitations; Prohibited Activities.
+
+During his or her term, the Inspector General may not engage in an occupation for profit, except for teaching, or hold any other government office outside the duties of the Inspector General. Subject to applicable law, the Inspector General shall not solicit votes or raise monetary or in-kind contributions for any candidate for an elective office. Any person who has held the position of Inspector General is not eligible for re-appointment. Subject to applicable law, the Inspector General may not hold any elective City office until two (2) years after leaving the position.
