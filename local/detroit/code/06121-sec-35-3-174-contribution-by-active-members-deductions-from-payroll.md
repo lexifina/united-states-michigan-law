@@ -1,0 +1,7 @@
+# Sec. 35-3-174. Contribution by active members; deductions from payroll.
+
+(a) The contributions for a member to the Benefit Plan to provide for the payment of death benefits delineated in Section 35-3-171 of this Code shall be adopted and amended from time to time by City Council resolution.
+
+(b) The Board shall certify the rates and submit them to the City Council for approval. The City shall make the proper deduction from the salary or compensation of each member from the date of the member’s enrollment in the Benefit Plan to the date his name last appeared on a City payroll. Every member shall be deemed to consent and agree to the deduction made and provided for in this section and receipt for the member’s full salary or compensation and payment of his salary or compensation, less such deduction, shall be a full and complete discharge of all claims and demands, whatsoever, for the services rendered by such person during the period covered by such payment, except as to the benefits provided for by the Benefit Plan. The proper authority or officer responsible for making up the payroll shall certify to the City Treasurer the amounts to be deducted from the pay of each member, and each of such amounts shall be deducted by the City Treasurer, and, when deducted, shall be paid into the funds of the Benefit Plan.
+
+(Charter 1918, T-IX, C-VIII, § 12; Code 1964, § 16-9-7; Code 1984, § 13-8-10(1) and (3))
