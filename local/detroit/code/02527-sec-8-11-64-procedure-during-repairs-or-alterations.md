@@ -1,0 +1,3 @@
+# Sec. 8-11-64. Procedure during repairs or alterations.
+
+The operator shall place the material hoist out of service during the course of alterations, raising or lowering the height of the tower, adjustments, repairs, servicing or inspection. During the course of this work, the operator shall operate the hoist only in response to directions from the unlimited-elevator journeyperson who is licensed by the City. The operator shall not return the material hoist to service until this work has been completed and has been given permission to do so by the unlimited-elevator journeyperson who is licensed by the City.
