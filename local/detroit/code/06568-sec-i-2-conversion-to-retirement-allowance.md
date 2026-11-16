@@ -1,0 +1,3 @@
+# Sec. I-2. Conversion to Retirement Allowance
+
+Upon the effective date of a Member's participation in the DROP program, the Member shall cease to accrue a Retirement Allowance under Component I and shall elect a form of payment for his or her Retirement Allowance pursuant to Part H of Article F. Seventy-five percent (75%) of the monthly Retirement Allowance (including applicable variable Pension Improvement Factor (Escalator) increases) that would have been payable, had the Member elected to terminate employment with the City on the effective date of his or her DROP election and receive an immediate Retirement Allowance, shall be paid into a DROP Account established on behalf of the Member under the Retirement System or in an entity selected by the Board.
