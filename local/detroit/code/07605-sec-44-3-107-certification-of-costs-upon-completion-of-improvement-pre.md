@@ -1,0 +1,3 @@
+# Sec. 44-3-107. Certification of costs upon completion of improvement; preparation of assessment roll; number of installments for assessment roll.
+
+Upon completion and acceptance of the improvement by the City Council, the City department, board or commission in charge of the improvement shall certify the cost of such improvement to the Board of Assessors, which shall proceed to prepare an assessment roll for such improvement, in accordance with Division 1 of this article. The assessment roll shall be in one or more, but not to exceed ten, annual installments. (Code 1964, § 21-10-36; Code 1984, § 18-12-78)
