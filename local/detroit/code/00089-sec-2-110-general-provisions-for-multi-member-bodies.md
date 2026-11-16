@@ -1,0 +1,3 @@
+# Sec. 2-110. General Provisions for Multi-Member Bodies.
+
+Any multi-member body created in this Charter or under Section 7-103 may select its officers and adopt rules of procedure. A majority of its members constitutes a quorum. The Body’s meetings shall be conducted in compliance with the Michigan Open Meetings Act, MCL 15.261 et seq., including making a record of its proceedings. The record shall be made available to the public in accordance with the Michigan Freedom of Information Act, MCL 15.231 et seq. Unless otherwise provided for in this Charter or in the Detroit City Code, each term begins on the fifteenth (15th) day of February and ends on the final February fourteenth (14th) of the term.
