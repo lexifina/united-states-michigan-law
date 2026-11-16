@@ -1,0 +1,3 @@
+# Sec. F-24. Disposition of surplus benefits upon death of Member and Beneficiary
+
+In the event a Member elected Option 2, 3, 3(A) or 3(B) provided for in Section F-23 of this Part H and both the Member and his or her designated joint Beneficiary die before there has been paid in Retirement Allowances an aggregate amount equal to his or her Accumulated Contributions standing to his or her credit in the Annuity Savings Fund at the time of his or her retirement, the difference between his or her said Accumulated Contributions and the said aggregate amount of Retirement Allowances paid shall be paid to the said retired Member's Beneficiary or legal representative.
