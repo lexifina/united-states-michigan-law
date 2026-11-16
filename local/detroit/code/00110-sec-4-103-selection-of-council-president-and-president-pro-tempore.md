@@ -1,0 +1,7 @@
+# Sec. 4-103. Selection of Council President and President Pro-Tempore.
+
+City Council shall select its President and President Pro-Tempore from among its members by majority vote of the members serving at its first regular session in 2014. The term for City Council President and President Pro-Tempore shall be four (4) years. Selection of the President and President Pro-Tempore shall be every four years.
+
+Members serving in the offices of President or President Pro-Tempore may be removed from their office by a unanimous vote of all members serving, exclusive of the officer being removed. If an officer is removed, the basis and vote for removal shall be publicly recorded in the minutes of City Council at a public meeting.
+
+In the event of a vacancy in the office of President, including by removal or temporary absence, the President Pro-Tempore shall serve as President for the unexpired term in the case of vacancy or removal, or until the return of the President in the case of absence due to succession under Section 5-109 or otherwise. Any vacancy in the office of President Pro-Tempore shall be filled by majority vote of members serving on the City Council for the unexpired term. However, if the office of President Pro-Tempore becomes available because of succession under Section 5-109, City Council shall select a President Pro-Tempore to serve until the return of the President and resulting resumption of the office by the President Pro-Tempore.
