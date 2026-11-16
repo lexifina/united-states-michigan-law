@@ -1,0 +1,3 @@
+# Sec. 20-5-26. Verification of on-site massage therapists required.
+
+Upon application and before any license required by this division shall be issued or renewed, it shall be the duty of the applicant to file with the Buildings, Safety Engineering, and Environmental Department Business License Center a copy of all licenses that have been issued by the Michigan Department of Licensing and Regulatory Affairs in accordance with Section 17957 of the Michigan Public Health Code, being MCL 333.17957, to individuals who will engage in the practice of massage therapy at the massage facility or at the massage school.
