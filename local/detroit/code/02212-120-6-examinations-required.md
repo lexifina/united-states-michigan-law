@@ -1,0 +1,5 @@
+# 120.6 Examinations required.
+
+A written and an oral examination for a Third-Class Stationary Engineer License shall be administered by the Director of the Buildings, Safety Engineering, and Environmental Department after payment of the examination fee that is established and approved under Section 106.5 of this code. No license shall be issued to an applicant until he or she has passed both examinations. The applicant shall attain a predetermined score in the written examination as set by the Department before he or she becomes eligible for the oral examination. An applicant who fails either the written examination or the subsequent oral examination shall wait at least 90 days from the date of the written examination before
+
+reapplying for the examinations, provided, that the Department is authorized in specific cases to make modification of the waiting period between examinations, which is not contrary to the public interest, so that the spirit of Section 120 of this code is observed.
