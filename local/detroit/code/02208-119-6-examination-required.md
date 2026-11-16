@@ -1,0 +1,3 @@
+# 119.6 Examination required.
+
+An examination for a High-Pressure Boiler Operator License, which consists of written and oral portions, shall be administered by the Director of the Buildings, Safety Engineering, and Environmental Department after payment of the examination fee that is established and approved under Section 106.5 of this code. No license shall be issued to an applicant until he or she has passed the examination. An applicant who fails this examination shall wait at least 90 days before reapplying for the examination, provided, that the Department is authorized in specific cases to make modification of the waiting period between examinations, which is not contrary to the public interest, so that the spirit of Section 119 of this code is observed.
