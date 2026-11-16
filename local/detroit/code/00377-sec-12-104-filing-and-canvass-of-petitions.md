@@ -1,0 +1,3 @@
+# Sec. 12-104. Filing and Canvass of Petitions.
+
+Petitions to adopt or rescind an ordinance shall be filed with the Office of the City Clerk. The City Clerk shall verify the number of petitions that were filed and transmit petitions to the Department of Elections for a canvass of the petitions. Within ten (10) days of receipt, the Department of Elections shall canvass the signatures thereon to determine their sufficiency and make a report of the result to the City Council. Any signature on an initiative petition obtained more than six (6) months before the filing of the petition with the Office of the City Clerk shall not be counted.
