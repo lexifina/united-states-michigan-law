@@ -1,0 +1,3 @@
+# a. Issuance and service.
+
+Where the Administrator determines that a taxpayer or an employer subject to the provisions of this article has failed to pay the full amount of the tax due or tax withheld, the Administrator shall issue a proposed assessment, which shows the amount due and unpaid together with interest and penalties that may have accrued thereon. The proposed assessment shall be served upon the taxpayer or employer in person, or by mailing by registered or certified mail to the last-known address of the taxpayer or employer. Proof of mailing the proposed assessment is *prima facie* evidence of receipt thereof by the addressee.
