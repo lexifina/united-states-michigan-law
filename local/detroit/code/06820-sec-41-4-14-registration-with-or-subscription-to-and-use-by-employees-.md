@@ -1,0 +1,5 @@
+# Sec. 41-4-14. Registration with or subscription to, and use by employees of, database required.
+
+(a) In accordance with Section 11(1) and (2) of the Michigan Scrap Metal Regulatory Act, being MCL 445.431(1) and (2), a scrap metal dealer shall register with or subscribe to, maintain that registration or subscription with, and use in the conduct of its business, an internet-based database available to scrap metal dealers, law enforcement agencies, and the general public that lists and tracks, at a minimum, thefts of scrap metal.
+
+(b) A scrap metal dealer shall ensure that it makes available to each of its employees engaged in purchasing or weighing scrap metal sold or offered for sale to the scrap metal dealer each theft alert, or similar notice that a scrap metal theft has occurred, that the scrap metal dealer receives from the database service described in this section, and that those employees review any recent alerts or similar notices that they have not previously reviewed on a daily basis.
