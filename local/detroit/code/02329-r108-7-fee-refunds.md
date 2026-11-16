@@ -1,0 +1,3 @@
+# R108.7 Fee refunds.
+
+Except for a permit that is fraudulently obtained, the holder of a permit that is issued under this code may make a written request that the Building Official cancel the permit, provided, that such request is made within six months from the date of issuance of the permit and prior to any inspection or other action taken under the permit, including the exercise of any privilege granted by the permit. Where the permit is canceled, the City Treasurer, upon notification in writing from the Building Official, shall make a refund of 80 percent of all fees paid in connection with the issuance of such unused permit.
