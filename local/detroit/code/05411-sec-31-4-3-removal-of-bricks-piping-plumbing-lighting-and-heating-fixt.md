@@ -1,0 +1,3 @@
+# Sec. 31-4-3. Removal of bricks, piping, plumbing, lighting and heating fixtures, appliances, metal materials or appurtenances from vacant building or structure without written authorization.
+
+It shall be unlawful for any person, except an officer, employee, or contractual agent of a governmental agency in the performance of a public duty to remove bricks, piping, plumbing, lighting or heating fixtures, appliances, iron, brass, copper, tin, zinc, aluminum or other scrap metal materials, or other appurtenances from any vacant building or structure in the City without the written authorization of the property owner, lessee, agent, or trustee thereof. (Code 1964, § 39-1-93; Code 1984, § 38-4-7)
