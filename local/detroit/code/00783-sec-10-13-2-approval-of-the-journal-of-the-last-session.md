@@ -1,0 +1,3 @@
+# Sec. 10.13.2. Approval of the Journal of the Last Session.
+
+An annotated agenda of the vote taken on each item shall be available from the City Clerk no later than the next business day after each Formal Session. A written report of ordinances introduced, resolutions passed, and resolutions having the effect of law shall be normally available no later than two days following Mayoral action on said items. A draft of the meeting minutes shall be prepared within 10 working days of each Formal Session. At a subsequent Formal Session, the City Council shall approve, by motion, the Formal Session minutes.
