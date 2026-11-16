@@ -1,0 +1,3 @@
+# Sec. 17.9. Construction
+
+Words in the singular should be read and construed as though used in the plural, and words in the plural should be read and construed as though used in the singular, where appropriate. The words "hereof", "herein", and "hereunder" and other similar compounds of the word "here", shall mean and refer to Component I and/or Component II of this Combined Plan Document or to the Combined Plan Document in its entirety, as the context may require, and not to any particular provision or section thereof. The table of contents, article and section headings are included for convenience of reference, and are not intended to add to, or subtract from, the terms of the Combined Plan Document or the Retirement System created hereunder.
