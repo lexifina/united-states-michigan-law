@@ -1,0 +1,3 @@
+# Sec. 8-9-92. Certificate of Registration fee required for equipment placed out of use by owner.
+
+Unless the elevator meets all of the requirements for being placed out of service pursuant to Section 8-9-131 of this Code and is placed out of service by the Department, equipment placed out of use by the owner, or agent of the owner, shall be considered billable and payment of the non-refundable fee for the Certificate of Registration, as defined in Section 8-9-11 of this Code, is required. Where the fee is paid by check or money order, it shall be made payable to the "Treasurer, City of Detroit."
