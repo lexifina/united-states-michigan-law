@@ -1,0 +1,4 @@
+# Sec. 17.7. Required Distributions - Compliance with Code Section 401(a)(9) and Regulations
+
+The Retirement System will apply the minimum distribution requirements of Code Section 401(a)(9) in accordance with the final regulations issued thereunder, notwithstanding any provision in the Combined Plan Document to the contrary. Pursuant to Code Section 401(a)(9)(A)(ii), a Member’s interest must begin to be distributed by the later of (i) the April 1 of the calendar year following the calendar year in which he attains the Age of seventy and one-half (70-1/2), or (ii) April 1 of the calendar year following the year in which he retires. Distributions will be made in accordance with Regulations Sections 1.401(a)(9)-2 through 1.401(a)(9)-9. The
+provisions of this Section 17.7 and the regulations cited herein and incorporated by reference override any inconsistent plan distribution options.
