@@ -1,0 +1,3 @@
+# Sec. 12.5. Council Staff.
+
+Council Members shall be permitted to have one staff person attend a closed session. Each Council Member may choose which staff person they wish to attend a particular closed session. Any staff person attending a closed session must sign a confidentiality agreement before attending a closed session. A copy of the signed agreement shall be placed on file with the Legislative Policy Division. Council Members may invite other necessary parties to attend a closed session provided the necessary parties agree to keep confidential any matters discussed. All staff and necessary parties are required to sign an attendance sheet for the closed session that shall be placed on file with the Legislative Policy Division.
