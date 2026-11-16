@@ -1,0 +1,5 @@
+# Sec. 44-3-5. Petition to be presented; plan of improvement and estimated cost; tentative assessment roll.
+
+No local improvement of any kind, nature or description to be financed by special assessment shall be undertaken by the City or be contracted for in any district until a petition is presented as required by this Code. Upon the filing of such a petition, the Department of Public Works in charge of such improvement shall be directed by the City Council to prepare a plan of the improvement, showing the property to be benefited and the estimated cost thereof, together with a report from the City Treasurer showing the tax history of the property located within the special improvement district. If such tax history of the property located within the special improvement district satisfies the requirements of Section 44-3-3 of this Code and the City Council shall deem the improvement necessary, the Body may direct, in its discretion, the Board of Assessors to prepare a tentative assessment roll based upon an estimate furnished by the Department of Public Works in charge of such improvement.
+
+(Code 1964, § 21-10-3; Code 1984, § 18-12-5)
