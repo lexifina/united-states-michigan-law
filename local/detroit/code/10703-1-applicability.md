@@ -1,0 +1,3 @@
+# (1) Applicability.
+
+In addition to the parking waiver granted for buildings not exceeding 3,000 square feet under Section 50-14-7(3) of this Code, in a Traditional Main Street Overlay Area, as provided in Section 50-11-382 of this Code, the Planning and Development Department may grant a waiver of the off-street parking requirements for the first 3,000 square feet of pedestrian-oriented retail, service, or commercial uses. The Planning and Development Department shall have authority to consider such waiver, ensuring that the waiver will not be injurious to the adjacent or surrounding areas by creating or increasing traffic congestion or by disrupting traffic circulation.
